@@ -1,0 +1,26 @@
+-- Source: Drive
+CREATE TABLE "cfbd"."drive" (
+  "cfbd_id" BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "offense" TEXT NOT NULL,
+  "offense_conference" TEXT,
+  "defense" TEXT NOT NULL,
+  "defense_conference" TEXT,
+  "game_id" INTEGER NOT NULL,
+  "id" TEXT NOT NULL,
+  "drive_number" INTEGER,
+  "scoring" BOOLEAN NOT NULL,
+  "start_period" INTEGER NOT NULL,
+  "start_yardline" INTEGER NOT NULL,
+  "start_yards_to_goal" INTEGER NOT NULL,
+  "end_period" INTEGER NOT NULL,
+  "end_yardline" INTEGER NOT NULL,
+  "end_yards_to_goal" INTEGER NOT NULL,
+  "plays" INTEGER NOT NULL,
+  "yards" INTEGER NOT NULL,
+  "drive_result" TEXT NOT NULL,
+  "is_home_offense" BOOLEAN NOT NULL,
+  "start_offense_score" INTEGER NOT NULL,
+  "start_defense_score" INTEGER NOT NULL,
+  "end_offense_score" INTEGER NOT NULL,
+  "end_defense_score" INTEGER NOT NULL
+);

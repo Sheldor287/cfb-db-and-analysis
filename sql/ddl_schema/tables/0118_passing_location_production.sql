@@ -1,0 +1,27 @@
+-- Source: PassingLocationProduction
+CREATE TABLE "cfbd"."passing_location_production" (
+  "cfbd_id" BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "attempts" INTEGER NOT NULL,
+  "completions" INTEGER NOT NULL,
+  "incompletions" INTEGER NOT NULL,
+  "interceptions" INTEGER NOT NULL,
+  "completion_rate" DOUBLE PRECISION,
+  "air_yards_attempts_available" INTEGER NOT NULL,
+  "total_air_yards" INTEGER,
+  "average_depth_of_target" DOUBLE PRECISION,
+  "total_yards_attempts_available" INTEGER NOT NULL,
+  "total_yards" INTEGER,
+  "yards_after_catch_attempts_available" INTEGER NOT NULL,
+  "total_yards_after_catch" INTEGER,
+  "average_yards_after_catch" DOUBLE PRECISION,
+  "success_rate" DOUBLE PRECISION NOT NULL,
+  "ppa" DOUBLE PRECISION NOT NULL,
+  "total_ppa" DOUBLE PRECISION NOT NULL,
+  "explosiveness" DOUBLE PRECISION NOT NULL,
+  "ppa_attempts_available" INTEGER NOT NULL,
+  "success_attempts_available" INTEGER NOT NULL,
+  "successful_attempts" INTEGER NOT NULL,
+  "successful_ppa_attempts_available" INTEGER NOT NULL,
+  "yards_per_attempt" DOUBLE PRECISION,
+  "air_yards_per_attempt" DOUBLE PRECISION
+);

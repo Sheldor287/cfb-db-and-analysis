@@ -1,0 +1,27 @@
+-- Source: GameWeather
+CREATE TABLE "cfbd"."game_weather" (
+  "cfbd_id" BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "id" INTEGER NOT NULL,
+  "season" INTEGER NOT NULL,
+  "week" INTEGER NOT NULL,
+  "season_type" TEXT NOT NULL,
+  "start_time" TIMESTAMPTZ NOT NULL,
+  "game_indoors" BOOLEAN NOT NULL,
+  "home_team" TEXT NOT NULL,
+  "home_conference" TEXT,
+  "away_team" TEXT NOT NULL,
+  "away_conference" TEXT,
+  "venue_id" INTEGER NOT NULL,
+  "venue" TEXT NOT NULL,
+  "temperature" DOUBLE PRECISION,
+  "dew_point" DOUBLE PRECISION,
+  "humidity" DOUBLE PRECISION,
+  "precipitation" DOUBLE PRECISION,
+  "snowfall" DOUBLE PRECISION,
+  "wind_direction" DOUBLE PRECISION,
+  "wind_speed" DOUBLE PRECISION,
+  "pressure" DOUBLE PRECISION,
+  "weather_condition_code" DOUBLE PRECISION,
+  "weather_condition" TEXT,
+  CONSTRAINT "ck_game_weather_season_type_enum" CHECK ("season_type" IN ('regular', 'postseason', 'both', 'allstar', 'spring_regular', 'spring_postseason'))
+);

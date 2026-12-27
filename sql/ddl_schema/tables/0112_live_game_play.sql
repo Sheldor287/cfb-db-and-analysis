@@ -1,0 +1,26 @@
+-- Source: LiveGamePlay
+CREATE TABLE "cfbd"."live_game_play" (
+  "cfbd_id" BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "id" TEXT NOT NULL,
+  "home_score" INTEGER NOT NULL,
+  "away_score" INTEGER NOT NULL,
+  "period" INTEGER NOT NULL,
+  "clock" TEXT NOT NULL,
+  "wall_clock" TIMESTAMPTZ NOT NULL,
+  "team_id" INTEGER NOT NULL,
+  "team" TEXT NOT NULL,
+  "down" INTEGER NOT NULL,
+  "distance" INTEGER NOT NULL,
+  "yards_to_goal" INTEGER NOT NULL,
+  "yards_gained" INTEGER NOT NULL,
+  "play_type_id" INTEGER NOT NULL,
+  "play_type" TEXT NOT NULL,
+  "epa" DOUBLE PRECISION,
+  "garbage_time" BOOLEAN NOT NULL,
+  "success" BOOLEAN NOT NULL,
+  "rush_pass" TEXT NOT NULL,
+  "down_type" TEXT NOT NULL,
+  "play_text" TEXT NOT NULL,
+  CONSTRAINT "ck_live_game_play_rush_pass_enum" CHECK ("rush_pass" IN ('rush', 'pass', 'other')),
+  CONSTRAINT "ck_live_game_play_down_type_enum" CHECK ("down_type" IN ('passing', 'standard'))
+);

@@ -1,0 +1,83 @@
+-- Review items retained from the logical model and DDL generation.
+-- FK candidate adjusted_team_metrics.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate team_season_stat_rankings.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate team_season_overview.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate team_ats.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate team_conference_change.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate team_conference_change.from_conference_id -> conference omitted: target has no enforced unique key.
+-- FK candidate team_conference_change.to_conference_id -> conference omitted: target has no enforced unique key.
+-- FK candidate team_conference_affiliation.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate team_conference_affiliation.conference_id -> conference omitted: target has no enforced unique key.
+-- FK candidate player_game_success_rate.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate advanced_game_stat.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate game_havoc_stats.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate rushing_play.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate rushing_play.play_id -> play omitted: target has no enforced unique key.
+-- FK candidate rushing_play.drive_id -> drive omitted: target has no enforced unique key.
+-- FK candidate rushing_play.offense_id -> team omitted: target has no enforced unique key.
+-- FK candidate rushing_play.defense_id -> team omitted: target has no enforced unique key.
+-- FK candidate player_rushing_game.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate team_rushing_game.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate poll_rank.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate punting_play.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate punting_play.play_id -> play omitted: target has no enforced unique key.
+-- FK candidate punting_play.drive_id -> drive omitted: target has no enforced unique key.
+-- FK candidate punting_play.punting_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate punting_play.receiving_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate player_punting_game.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate team_punting_game.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate play.drive_id -> drive omitted: target has no enforced unique key.
+-- FK candidate play.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate play_stat.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate play_stat.drive_id -> drive omitted: target has no enforced unique key.
+-- FK candidate play_stat.play_id -> play omitted: target has no enforced unique key.
+-- FK candidate playoff_matchup_slot_source.matchup_id -> matchup omitted: target has no enforced unique key.
+-- FK candidate playoff_linked_game.venue_id -> venue omitted: target has no enforced unique key.
+-- FK candidate playoff_advancement.matchup_id -> matchup omitted: target has no enforced unique key.
+-- FK candidate passing_play.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate passing_play.play_id -> play omitted: target has no enforced unique key.
+-- FK candidate passing_play.drive_id -> drive omitted: target has no enforced unique key.
+-- FK candidate passing_play.offense_id -> team omitted: target has no enforced unique key.
+-- FK candidate passing_play.defense_id -> team omitted: target has no enforced unique key.
+-- FK candidate player_passing_game.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate team_passing_game.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate team_game_predicted_points_added.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate player_game_predicted_points_added.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate play_win_probability.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate play_win_probability.play_id -> play omitted: target has no enforced unique key.
+-- FK candidate play_win_probability.home_id -> team omitted: target has no enforced unique key.
+-- FK candidate play_win_probability.away_id -> team omitted: target has no enforced unique key.
+-- FK candidate pregame_win_probability.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate live_game_team.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate live_game_play.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate live_game_play.play_type_id -> play_type omitted: target has no enforced unique key.
+-- FK candidate live_game_drive.offense_id -> team omitted: target has no enforced unique key.
+-- FK candidate live_game_drive.defense_id -> team omitted: target has no enforced unique key.
+-- FK candidate betting_game.home_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate betting_game.away_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate game.venue_id -> venue omitted: target has no enforced unique key.
+-- FK candidate game.home_id -> team omitted: target has no enforced unique key.
+-- FK candidate game.away_id -> team omitted: target has no enforced unique key.
+-- FK candidate game_team_stats_team.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate game_weather.venue_id -> venue omitted: target has no enforced unique key.
+-- FK candidate recent_result.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate free_preview_team.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate series_meeting.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate series_meeting.home_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate series_meeting.away_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate series_meeting.winner_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate series_history.home_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate series_history.away_team_id -> team omitted: target has no enforced unique key.
+-- FK candidate series_history_streak.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate adjusted_preview_team.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate team_records.team_id -> team omitted: target has no enforced unique key.
+-- FK candidate drive.game_id -> game omitted: target has no enforced unique key.
+-- FK candidate draft_pick.nfl_athlete_id -> player.id omitted: SQL type mismatch or missing target column.
+-- FK candidate draft_pick.college_id -> team omitted: target has no enforced unique key.
+-- FK candidate coach_season.team_id -> team omitted: target has no enforced unique key.
+-- No scalar FK column for roster_player.recruit_ids -> recruit (Scalar ID collection name matches a component; association entity is 'roster_player_recruit_ids').
+-- Model issue [union_attribute] TeamStat.statValue: Union alternatives are preserved and need modeling review.
+-- Model issue [lookup_values_require_api_observation] SelectedOdds.providerId: Provider names are enumerated, but providerId-to-name pairs must come from API response data.
+-- Model issue [lookup_crosswalk_requires_api_data] DraftTeam: DraftTeam has no ID field; populate NFL team IDs from DraftPick and crosswalk names to DraftTeam metadata.
+-- Model issue [unresolved_foreign_key_candidate] DraftPick.collegeAthleteId: ID-shaped property has no matching component schema; relationship is not asserted.
+-- Model issue [relationship_type_mismatch] DraftPick.nflAthleteId: Player reference type 'integer' differs from player ID type 'string'.

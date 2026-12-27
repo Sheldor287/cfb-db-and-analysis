@@ -1,0 +1,26 @@
+-- Source: DetailedCoachSeason
+CREATE TABLE "cfbd"."detailed_coach_season" (
+  "cfbd_id" BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "games" INTEGER NOT NULL,
+  "wins" INTEGER NOT NULL,
+  "losses" INTEGER NOT NULL,
+  "ties" INTEGER NOT NULL,
+  "win_percentage" DOUBLE PRECISION,
+  "coach_ref_id" BIGINT NOT NULL,
+  "team_ref_id" BIGINT NOT NULL,
+  "year" INTEGER NOT NULL,
+  "preseason_rank" INTEGER,
+  "postseason_rank" INTEGER,
+  "srs" DOUBLE PRECISION,
+  "sp_overall" DOUBLE PRECISION,
+  "sp_offense" DOUBLE PRECISION,
+  "sp_defense" DOUBLE PRECISION,
+  "team_metrics_ref_id" BIGINT NOT NULL,
+  "recruiting_ref_id" BIGINT NOT NULL,
+  "poll_resume_ref_id" BIGINT,
+  "attribution_complete" BOOLEAN NOT NULL,
+  "record_splits_ref_id" BIGINT,
+  "scoring_ref_id" BIGINT,
+  "cfp_ref_id" BIGINT NOT NULL,
+  "draft_following_season_ref_id" BIGINT
+);

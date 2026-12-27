@@ -1,0 +1,8 @@
+-- Source: TeamHavoc
+CREATE TABLE "cfbd"."team_havoc" (
+  "cfbd_id" BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "team" TEXT NOT NULL,
+  "total" DOUBLE PRECISION NOT NULL,
+  "front_seven" DOUBLE PRECISION NOT NULL,
+  "db" DOUBLE PRECISION NOT NULL
+);
