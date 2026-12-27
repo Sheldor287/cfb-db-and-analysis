@@ -1,0 +1,11 @@
+.env
+.env.local
+.vscode
+*.egg-info
+*.pyc
+__pycache__/
+*.log
+*.sqlite3
+*.db
+*.bak
+logs/
