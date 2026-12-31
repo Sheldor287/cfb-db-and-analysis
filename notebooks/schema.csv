@@ -1,0 +1,2804 @@
+table_name,column_name,data_type,is_nullable
+adjusted_game_preview,cfbd_id,bigint,NO
+adjusted_game_preview,assembled_at,timestamp with time zone,NO
+adjusted_game_preview,game_ref_id,bigint,NO
+adjusted_game_preview,availability,text,NO
+adjusted_game_preview,reason,text,YES
+adjusted_game_preview,analysis_ref_id,bigint,YES
+adjusted_preview_analysis,cfbd_id,bigint,NO
+adjusted_preview_analysis,home_ref_id,bigint,NO
+adjusted_preview_analysis,away_ref_id,bigint,NO
+adjusted_preview_team,cfbd_id,bigint,NO
+adjusted_preview_team,team_id,integer,NO
+adjusted_preview_team,season,integer,NO
+adjusted_preview_team,team_metrics_ref_id,bigint,NO
+adjusted_preview_team,passing_ref_id,bigint,NO
+adjusted_preview_team,rushing_ref_id,bigint,NO
+adjusted_preview_team,kicking_ref_id,bigint,NO
+adjusted_team_metrics,cfbd_id,bigint,NO
+adjusted_team_metrics,year,integer,NO
+adjusted_team_metrics,team_id,integer,NO
+adjusted_team_metrics,team,text,NO
+adjusted_team_metrics,conference,text,NO
+adjusted_team_metrics,explosiveness,double precision,NO
+adjusted_team_metrics,explosiveness_allowed,double precision,NO
+adjusted_team_metrics_epa,cfbd_id,bigint,NO
+adjusted_team_metrics_epa,rushing,double precision,NO
+adjusted_team_metrics_epa,passing,double precision,NO
+adjusted_team_metrics_epa,total,double precision,NO
+adjusted_team_metrics_epa,parent_row_id,bigint,NO
+adjusted_team_metrics_epa_allowed,cfbd_id,bigint,NO
+adjusted_team_metrics_epa_allowed,rushing,double precision,NO
+adjusted_team_metrics_epa_allowed,passing,double precision,NO
+adjusted_team_metrics_epa_allowed,total,double precision,NO
+adjusted_team_metrics_epa_allowed,parent_row_id,bigint,NO
+adjusted_team_metrics_rushing,cfbd_id,bigint,NO
+adjusted_team_metrics_rushing,highlight_yards,double precision,NO
+adjusted_team_metrics_rushing,open_field_yards,double precision,NO
+adjusted_team_metrics_rushing,second_level_yards,double precision,NO
+adjusted_team_metrics_rushing,line_yards,double precision,NO
+adjusted_team_metrics_rushing,parent_row_id,bigint,NO
+adjusted_team_metrics_rushing_allowed,cfbd_id,bigint,NO
+adjusted_team_metrics_rushing_allowed,highlight_yards,double precision,NO
+adjusted_team_metrics_rushing_allowed,open_field_yards,double precision,NO
+adjusted_team_metrics_rushing_allowed,second_level_yards,double precision,NO
+adjusted_team_metrics_rushing_allowed,line_yards,double precision,NO
+adjusted_team_metrics_rushing_allowed,parent_row_id,bigint,NO
+adjusted_team_metrics_success_rate,cfbd_id,bigint,NO
+adjusted_team_metrics_success_rate,passing_downs,double precision,NO
+adjusted_team_metrics_success_rate,standard_downs,double precision,NO
+adjusted_team_metrics_success_rate,total,double precision,NO
+adjusted_team_metrics_success_rate,parent_row_id,bigint,NO
+adjusted_team_metrics_success_rate_allowed,cfbd_id,bigint,NO
+adjusted_team_metrics_success_rate_allowed,passing_downs,double precision,NO
+adjusted_team_metrics_success_rate_allowed,standard_downs,double precision,NO
+adjusted_team_metrics_success_rate_allowed,total,double precision,NO
+adjusted_team_metrics_success_rate_allowed,parent_row_id,bigint,NO
+advanced_box_score,cfbd_id,bigint,NO
+advanced_box_score_error,cfbd_id,bigint,NO
+advanced_box_score_error,message,text,NO
+advanced_box_score_game_info,cfbd_id,bigint,NO
+advanced_box_score_game_info,excitement,double precision,NO
+advanced_box_score_game_info,home_winner,boolean,NO
+advanced_box_score_game_info,away_win_prob,double precision,NO
+advanced_box_score_game_info,away_points,integer,NO
+advanced_box_score_game_info,away_team,text,NO
+advanced_box_score_game_info,home_win_prob,double precision,NO
+advanced_box_score_game_info,home_points,integer,NO
+advanced_box_score_game_info,home_team,text,NO
+advanced_box_score_game_info,parent_row_id,bigint,NO
+advanced_box_score_players,cfbd_id,bigint,NO
+advanced_box_score_players,parent_row_id,bigint,NO
+advanced_box_score_teams,cfbd_id,bigint,NO
+advanced_box_score_teams,parent_row_id,bigint,NO
+advanced_game_stat,cfbd_id,bigint,NO
+advanced_game_stat,game_id,integer,NO
+advanced_game_stat,season,integer,NO
+advanced_game_stat,season_type,text,NO
+advanced_game_stat,week,integer,NO
+advanced_game_stat,team,text,NO
+advanced_game_stat,opponent,text,NO
+advanced_game_stat_defense,cfbd_id,bigint,NO
+advanced_game_stat_defense,open_field_yards_total,integer,YES
+advanced_game_stat_defense,open_field_yards,double precision,NO
+advanced_game_stat_defense,second_level_yards_total,integer,NO
+advanced_game_stat_defense,second_level_yards,double precision,NO
+advanced_game_stat_defense,line_yards_total,integer,NO
+advanced_game_stat_defense,line_yards,double precision,NO
+advanced_game_stat_defense,stuff_rate,double precision,NO
+advanced_game_stat_defense,power_success,double precision,YES
+advanced_game_stat_defense,explosiveness,double precision,NO
+advanced_game_stat_defense,success_rate,double precision,NO
+advanced_game_stat_defense,total_ppa,double precision,NO
+advanced_game_stat_defense,ppa,double precision,NO
+advanced_game_stat_defense,drives,integer,NO
+advanced_game_stat_defense,plays,integer,NO
+advanced_game_stat_defense,parent_row_id,bigint,NO
+advanced_game_stat_defense_passing_downs,cfbd_id,bigint,NO
+advanced_game_stat_defense_passing_downs,explosiveness,double precision,YES
+advanced_game_stat_defense_passing_downs,success_rate,double precision,NO
+advanced_game_stat_defense_passing_downs,ppa,double precision,NO
+advanced_game_stat_defense_passing_downs,parent_row_id,bigint,NO
+advanced_game_stat_defense_passing_plays,cfbd_id,bigint,NO
+advanced_game_stat_defense_passing_plays,explosiveness,double precision,YES
+advanced_game_stat_defense_passing_plays,success_rate,double precision,NO
+advanced_game_stat_defense_passing_plays,total_ppa,double precision,NO
+advanced_game_stat_defense_passing_plays,ppa,double precision,NO
+advanced_game_stat_defense_passing_plays,parent_row_id,bigint,NO
+advanced_game_stat_defense_rushing_plays,cfbd_id,bigint,NO
+advanced_game_stat_defense_rushing_plays,explosiveness,double precision,YES
+advanced_game_stat_defense_rushing_plays,success_rate,double precision,NO
+advanced_game_stat_defense_rushing_plays,total_ppa,double precision,NO
+advanced_game_stat_defense_rushing_plays,ppa,double precision,NO
+advanced_game_stat_defense_rushing_plays,parent_row_id,bigint,NO
+advanced_game_stat_defense_standard_downs,cfbd_id,bigint,NO
+advanced_game_stat_defense_standard_downs,explosiveness,double precision,YES
+advanced_game_stat_defense_standard_downs,success_rate,double precision,NO
+advanced_game_stat_defense_standard_downs,ppa,double precision,NO
+advanced_game_stat_defense_standard_downs,parent_row_id,bigint,NO
+advanced_game_stat_offense,cfbd_id,bigint,NO
+advanced_game_stat_offense,open_field_yards_total,integer,NO
+advanced_game_stat_offense,open_field_yards,double precision,YES
+advanced_game_stat_offense,second_level_yards_total,integer,NO
+advanced_game_stat_offense,second_level_yards,double precision,NO
+advanced_game_stat_offense,line_yards_total,integer,NO
+advanced_game_stat_offense,line_yards,double precision,NO
+advanced_game_stat_offense,stuff_rate,double precision,NO
+advanced_game_stat_offense,power_success,double precision,YES
+advanced_game_stat_offense,explosiveness,double precision,YES
+advanced_game_stat_offense,success_rate,double precision,NO
+advanced_game_stat_offense,total_ppa,double precision,NO
+advanced_game_stat_offense,ppa,double precision,NO
+advanced_game_stat_offense,drives,integer,NO
+advanced_game_stat_offense,plays,integer,NO
+advanced_game_stat_offense,parent_row_id,bigint,NO
+advanced_game_stat_offense_passing_downs,cfbd_id,bigint,NO
+advanced_game_stat_offense_passing_downs,explosiveness,double precision,YES
+advanced_game_stat_offense_passing_downs,success_rate,double precision,NO
+advanced_game_stat_offense_passing_downs,ppa,double precision,NO
+advanced_game_stat_offense_passing_downs,parent_row_id,bigint,NO
+advanced_game_stat_offense_passing_plays,cfbd_id,bigint,NO
+advanced_game_stat_offense_passing_plays,explosiveness,double precision,YES
+advanced_game_stat_offense_passing_plays,success_rate,double precision,NO
+advanced_game_stat_offense_passing_plays,total_ppa,double precision,NO
+advanced_game_stat_offense_passing_plays,ppa,double precision,NO
+advanced_game_stat_offense_passing_plays,parent_row_id,bigint,NO
+advanced_game_stat_offense_rushing_plays,cfbd_id,bigint,NO
+advanced_game_stat_offense_rushing_plays,explosiveness,double precision,YES
+advanced_game_stat_offense_rushing_plays,success_rate,double precision,NO
+advanced_game_stat_offense_rushing_plays,total_ppa,double precision,NO
+advanced_game_stat_offense_rushing_plays,ppa,double precision,NO
+advanced_game_stat_offense_rushing_plays,parent_row_id,bigint,NO
+advanced_game_stat_offense_standard_downs,cfbd_id,bigint,NO
+advanced_game_stat_offense_standard_downs,explosiveness,double precision,YES
+advanced_game_stat_offense_standard_downs,success_rate,double precision,NO
+advanced_game_stat_offense_standard_downs,ppa,double precision,NO
+advanced_game_stat_offense_standard_downs,parent_row_id,bigint,NO
+advanced_season_stat,cfbd_id,bigint,NO
+advanced_season_stat,season,integer,NO
+advanced_season_stat,team,text,NO
+advanced_season_stat,conference,text,NO
+advanced_season_stat_defense,cfbd_id,bigint,NO
+advanced_season_stat_defense,points_per_opportunity,double precision,NO
+advanced_season_stat_defense,total_opportunies,integer,NO
+advanced_season_stat_defense,open_field_yards_total,integer,NO
+advanced_season_stat_defense,open_field_yards,double precision,NO
+advanced_season_stat_defense,second_level_yards_total,integer,NO
+advanced_season_stat_defense,second_level_yards,double precision,NO
+advanced_season_stat_defense,line_yards_total,integer,NO
+advanced_season_stat_defense,line_yards,double precision,NO
+advanced_season_stat_defense,stuff_rate,double precision,NO
+advanced_season_stat_defense,power_success,double precision,YES
+advanced_season_stat_defense,explosiveness,double precision,YES
+advanced_season_stat_defense,success_rate,double precision,NO
+advanced_season_stat_defense,total_ppa,double precision,NO
+advanced_season_stat_defense,ppa,double precision,NO
+advanced_season_stat_defense,drives,integer,NO
+advanced_season_stat_defense,plays,integer,NO
+advanced_season_stat_defense,parent_row_id,bigint,NO
+advanced_season_stat_defense_field_position,cfbd_id,bigint,NO
+advanced_season_stat_defense_field_position,average_predicted_points,double precision,YES
+advanced_season_stat_defense_field_position,average_start,double precision,YES
+advanced_season_stat_defense_field_position,parent_row_id,bigint,NO
+advanced_season_stat_defense_havoc,cfbd_id,bigint,NO
+advanced_season_stat_defense_havoc,db,double precision,YES
+advanced_season_stat_defense_havoc,front_seven,double precision,YES
+advanced_season_stat_defense_havoc,total,double precision,YES
+advanced_season_stat_defense_havoc,parent_row_id,bigint,NO
+advanced_season_stat_defense_passing_downs,cfbd_id,bigint,NO
+advanced_season_stat_defense_passing_downs,explosiveness,double precision,YES
+advanced_season_stat_defense_passing_downs,success_rate,double precision,NO
+advanced_season_stat_defense_passing_downs,total_ppa,double precision,NO
+advanced_season_stat_defense_passing_downs,ppa,double precision,NO
+advanced_season_stat_defense_passing_downs,rate,double precision,NO
+advanced_season_stat_defense_passing_downs,parent_row_id,bigint,NO
+advanced_season_stat_defense_passing_plays,cfbd_id,bigint,NO
+advanced_season_stat_defense_passing_plays,explosiveness,double precision,YES
+advanced_season_stat_defense_passing_plays,success_rate,double precision,NO
+advanced_season_stat_defense_passing_plays,total_ppa,double precision,NO
+advanced_season_stat_defense_passing_plays,ppa,double precision,NO
+advanced_season_stat_defense_passing_plays,rate,double precision,NO
+advanced_season_stat_defense_passing_plays,parent_row_id,bigint,NO
+advanced_season_stat_defense_rushing_plays,cfbd_id,bigint,NO
+advanced_season_stat_defense_rushing_plays,explosiveness,double precision,YES
+advanced_season_stat_defense_rushing_plays,success_rate,double precision,NO
+advanced_season_stat_defense_rushing_plays,total_ppa,double precision,NO
+advanced_season_stat_defense_rushing_plays,ppa,double precision,NO
+advanced_season_stat_defense_rushing_plays,rate,double precision,NO
+advanced_season_stat_defense_rushing_plays,parent_row_id,bigint,NO
+advanced_season_stat_defense_standard_downs,cfbd_id,bigint,NO
+advanced_season_stat_defense_standard_downs,explosiveness,double precision,YES
+advanced_season_stat_defense_standard_downs,success_rate,double precision,NO
+advanced_season_stat_defense_standard_downs,ppa,double precision,NO
+advanced_season_stat_defense_standard_downs,rate,double precision,NO
+advanced_season_stat_defense_standard_downs,parent_row_id,bigint,NO
+advanced_season_stat_offense,cfbd_id,bigint,NO
+advanced_season_stat_offense,points_per_opportunity,double precision,NO
+advanced_season_stat_offense,total_opportunies,integer,NO
+advanced_season_stat_offense,open_field_yards_total,integer,NO
+advanced_season_stat_offense,open_field_yards,double precision,NO
+advanced_season_stat_offense,second_level_yards_total,integer,NO
+advanced_season_stat_offense,second_level_yards,double precision,NO
+advanced_season_stat_offense,line_yards_total,integer,NO
+advanced_season_stat_offense,line_yards,double precision,NO
+advanced_season_stat_offense,stuff_rate,double precision,NO
+advanced_season_stat_offense,power_success,double precision,YES
+advanced_season_stat_offense,explosiveness,double precision,YES
+advanced_season_stat_offense,success_rate,double precision,NO
+advanced_season_stat_offense,total_ppa,double precision,NO
+advanced_season_stat_offense,ppa,double precision,NO
+advanced_season_stat_offense,drives,integer,NO
+advanced_season_stat_offense,plays,integer,NO
+advanced_season_stat_offense,parent_row_id,bigint,NO
+advanced_season_stat_offense_field_position,cfbd_id,bigint,NO
+advanced_season_stat_offense_field_position,average_predicted_points,double precision,YES
+advanced_season_stat_offense_field_position,average_start,double precision,YES
+advanced_season_stat_offense_field_position,parent_row_id,bigint,NO
+advanced_season_stat_offense_havoc,cfbd_id,bigint,NO
+advanced_season_stat_offense_havoc,db,double precision,YES
+advanced_season_stat_offense_havoc,front_seven,double precision,YES
+advanced_season_stat_offense_havoc,total,double precision,YES
+advanced_season_stat_offense_havoc,parent_row_id,bigint,NO
+advanced_season_stat_offense_passing_downs,cfbd_id,bigint,NO
+advanced_season_stat_offense_passing_downs,explosiveness,double precision,YES
+advanced_season_stat_offense_passing_downs,success_rate,double precision,NO
+advanced_season_stat_offense_passing_downs,ppa,double precision,NO
+advanced_season_stat_offense_passing_downs,rate,double precision,NO
+advanced_season_stat_offense_passing_downs,parent_row_id,bigint,NO
+advanced_season_stat_offense_passing_plays,cfbd_id,bigint,NO
+advanced_season_stat_offense_passing_plays,explosiveness,double precision,YES
+advanced_season_stat_offense_passing_plays,success_rate,double precision,NO
+advanced_season_stat_offense_passing_plays,total_ppa,double precision,NO
+advanced_season_stat_offense_passing_plays,ppa,double precision,NO
+advanced_season_stat_offense_passing_plays,rate,double precision,NO
+advanced_season_stat_offense_passing_plays,parent_row_id,bigint,NO
+advanced_season_stat_offense_rushing_plays,cfbd_id,bigint,NO
+advanced_season_stat_offense_rushing_plays,explosiveness,double precision,YES
+advanced_season_stat_offense_rushing_plays,success_rate,double precision,NO
+advanced_season_stat_offense_rushing_plays,total_ppa,double precision,NO
+advanced_season_stat_offense_rushing_plays,ppa,double precision,NO
+advanced_season_stat_offense_rushing_plays,rate,double precision,NO
+advanced_season_stat_offense_rushing_plays,parent_row_id,bigint,NO
+advanced_season_stat_offense_standard_downs,cfbd_id,bigint,NO
+advanced_season_stat_offense_standard_downs,explosiveness,double precision,YES
+advanced_season_stat_offense_standard_downs,success_rate,double precision,NO
+advanced_season_stat_offense_standard_downs,ppa,double precision,NO
+advanced_season_stat_offense_standard_downs,rate,double precision,NO
+advanced_season_stat_offense_standard_downs,parent_row_id,bigint,NO
+aggregated_team_recruiting,cfbd_id,bigint,NO
+aggregated_team_recruiting,team,text,NO
+aggregated_team_recruiting,conference,text,NO
+aggregated_team_recruiting,position_group,text,YES
+aggregated_team_recruiting,average_rating,double precision,NO
+aggregated_team_recruiting,total_rating,double precision,NO
+aggregated_team_recruiting,commits,integer,NO
+aggregated_team_recruiting,average_stars,double precision,NO
+betting_game,cfbd_id,bigint,NO
+betting_game,id,integer,NO
+betting_game,season,integer,NO
+betting_game,season_type,text,NO
+betting_game,week,integer,NO
+betting_game,start_date,timestamp with time zone,NO
+betting_game,home_team_id,integer,NO
+betting_game,home_team,text,NO
+betting_game,home_conference,text,YES
+betting_game,home_classification,text,YES
+betting_game,home_score,integer,YES
+betting_game,away_team_id,integer,NO
+betting_game,away_team,text,NO
+betting_game,away_conference,text,YES
+betting_game,away_classification,text,YES
+betting_game,away_score,integer,YES
+calendar_week,cfbd_id,bigint,NO
+calendar_week,season,integer,NO
+calendar_week,week,integer,NO
+calendar_week,season_type,text,NO
+calendar_week,start_date,timestamp with time zone,NO
+calendar_week,end_date,timestamp with time zone,NO
+calendar_week,first_game_start,timestamp with time zone,NO
+calendar_week,last_game_start,timestamp with time zone,NO
+cfp_playoff,cfbd_id,bigint,NO
+cfp_playoff,season,integer,NO
+cfp_playoff,competition,text,NO
+cfp_playoff,format,text,NO
+cfp_playoff,team_count,integer,NO
+cfp_playoff,status,text,NO
+cfp_playoff,champion_ref_id,bigint,YES
+cfp_playoff_not_found,cfbd_id,bigint,NO
+cfp_playoff_not_found,message,text,NO
+coach,cfbd_id,bigint,NO
+coach,id,integer,NO
+coach,first_name,text,NO
+coach,last_name,text,NO
+coach,hire_date,timestamp with time zone,YES
+coach_alma_mater,cfbd_id,bigint,NO
+coach_alma_mater,id,integer,NO
+coach_alma_mater,school,text,NO
+coach_career,cfbd_id,bigint,NO
+coach_career,games,integer,NO
+coach_career,wins,integer,NO
+coach_career,losses,integer,NO
+coach_career,ties,integer,NO
+coach_career,win_percentage,double precision,YES
+coach_career,seasons,integer,NO
+coach_career,teams,integer,NO
+coach_career,first_year,integer,NO
+coach_career,last_year,integer,NO
+coach_cfp_context,cfbd_id,bigint,NO
+coach_cfp_context,appeared,boolean,NO
+coach_cfp_context,seed,integer,YES
+coach_cfp_context,outcome,text,YES
+coach_draft_context,cfbd_id,bigint,NO
+coach_draft_context,year,integer,NO
+coach_draft_context,total_picks,integer,NO
+coach_draft_context,first_round_picks,integer,NO
+coach_not_found,cfbd_id,bigint,NO
+coach_not_found,message,text,NO
+coach_poll_resume,cfbd_id,bigint,NO
+coach_poll_resume,preseason_rank,integer,YES
+coach_poll_resume,postseason_rank,integer,YES
+coach_poll_resume,best_rank,integer,YES
+coach_poll_resume,weeks_ranked,integer,NO
+coach_poll_resume,weeks_top_ten,integer,NO
+coach_profile,cfbd_id,bigint,NO
+coach_profile,id,integer,NO
+coach_profile,first_name,text,NO
+coach_profile,last_name,text,NO
+coach_profile,display_name,text,YES
+coach_profile,current_team_ref_id,bigint,YES
+coach_profile,career_ref_id,bigint,NO
+coach_profile,birth_date,text,YES
+coach_profile,alma_mater_ref_id,bigint,YES
+coach_profile,graduation_year,integer,YES
+coach_profile,wikidata_id,text,YES
+coach_profile,hall_of_fame_year,integer,YES
+coach_rating_context,cfbd_id,bigint,NO
+coach_rating_context,sp_special_teams,double precision,YES
+coach_rating_context,strength_of_schedule,double precision,YES
+coach_rating_context,second_order_wins,double precision,YES
+coach_rating_context,fpi,double precision,YES
+coach_rating_context_year_over_year,cfbd_id,bigint,NO
+coach_rating_context_year_over_year,sp_overall,double precision,YES
+coach_rating_context_year_over_year,srs,double precision,YES
+coach_rating_context_year_over_year,wins,integer,YES
+coach_rating_context_year_over_year,parent_row_id,bigint,NO
+coach_record,cfbd_id,bigint,NO
+coach_record,games,integer,NO
+coach_record,wins,integer,NO
+coach_record,losses,integer,NO
+coach_record,ties,integer,NO
+coach_record,win_percentage,double precision,YES
+coach_record_splits,cfbd_id,bigint,NO
+coach_record_splits,conference_ref_id,bigint,NO
+coach_record_splits,postseason_ref_id,bigint,NO
+coach_record_splits,home_ref_id,bigint,NO
+coach_record_splits,away_ref_id,bigint,NO
+coach_record_splits,neutral_ref_id,bigint,NO
+coach_recruiting_context,cfbd_id,bigint,NO
+coach_recruiting_context,rank,integer,YES
+coach_recruiting_context,points,double precision,YES
+coach_recruiting_context,talent,double precision,YES
+coach_reference,cfbd_id,bigint,NO
+coach_reference,id,integer,NO
+coach_reference,first_name,text,NO
+coach_reference,last_name,text,NO
+coach_scoring,cfbd_id,bigint,NO
+coach_scoring,points_for,integer,NO
+coach_scoring,points_against,integer,NO
+coach_scoring,average_point_differential,double precision,YES
+coach_season,cfbd_id,bigint,NO
+coach_season,team_id,integer,NO
+coach_season,school,text,NO
+coach_season,conference,text,YES
+coach_season,year,integer,NO
+coach_season,games,integer,NO
+coach_season,wins,integer,NO
+coach_season,losses,integer,NO
+coach_season,ties,integer,NO
+coach_season,win_percentage,double precision,YES
+coach_season,preseason_rank,integer,YES
+coach_season,postseason_rank,integer,YES
+coach_season,srs,double precision,YES
+coach_season,sp_overall,double precision,YES
+coach_season,sp_offense,double precision,YES
+coach_season,sp_defense,double precision,YES
+coach_season_team_reference,cfbd_id,bigint,NO
+coach_season_team_reference,id,integer,NO
+coach_season_team_reference,school,text,NO
+coach_season_team_reference,conference,text,YES
+coach_team_reference,cfbd_id,bigint,NO
+coach_team_reference,id,integer,NO
+coach_team_reference,school,text,NO
+coach_tenure,cfbd_id,bigint,NO
+coach_tenure,id,integer,NO
+coach_tenure,coach_ref_id,bigint,NO
+coach_tenure,team_ref_id,bigint,NO
+coach_tenure,hire_date,text,YES
+coach_tenure,start_year,integer,NO
+coach_tenure,end_year,integer,YES
+coach_tenure,effective_start,timestamp with time zone,YES
+coach_tenure,effective_end,timestamp with time zone,YES
+coach_tenure,is_interim,boolean,NO
+coach_tenure,active,boolean,NO
+coach_tenure,seasons,integer,NO
+coach_tenure,record_ref_id,bigint,NO
+coach_tenure,attribution_complete,boolean,NO
+conference,cfbd_id,bigint,NO
+conference,id,integer,NO
+conference,name,text,NO
+conference,short_name,text,YES
+conference,abbreviation,text,YES
+conference,classification,text,YES
+conference,member_count,integer,NO
+conference_sp,cfbd_id,bigint,NO
+conference_sp,year,integer,NO
+conference_sp,conference,text,NO
+conference_sp,rating,double precision,NO
+conference_sp,second_order_wins,double precision,YES
+conference_sp,sos,double precision,YES
+conference_sp_defense,cfbd_id,bigint,NO
+conference_sp_defense,passing_downs,double precision,YES
+conference_sp_defense,standard_downs,double precision,YES
+conference_sp_defense,passing,double precision,YES
+conference_sp_defense,rushing,double precision,YES
+conference_sp_defense,explosiveness,double precision,YES
+conference_sp_defense,success,double precision,YES
+conference_sp_defense,rating,double precision,NO
+conference_sp_defense,parent_row_id,bigint,NO
+conference_sp_defense_havoc,cfbd_id,bigint,NO
+conference_sp_defense_havoc,db,double precision,YES
+conference_sp_defense_havoc,front_seven,double precision,YES
+conference_sp_defense_havoc,total,double precision,YES
+conference_sp_defense_havoc,parent_row_id,bigint,NO
+conference_sp_offense,cfbd_id,bigint,NO
+conference_sp_offense,pace,double precision,YES
+conference_sp_offense,run_rate,double precision,YES
+conference_sp_offense,passing_downs,double precision,YES
+conference_sp_offense,standard_downs,double precision,YES
+conference_sp_offense,passing,double precision,YES
+conference_sp_offense,rushing,double precision,YES
+conference_sp_offense,explosiveness,double precision,YES
+conference_sp_offense,success,double precision,YES
+conference_sp_offense,rating,double precision,NO
+conference_sp_offense,parent_row_id,bigint,NO
+conference_sp_special_teams,cfbd_id,bigint,NO
+conference_sp_special_teams,rating,double precision,YES
+conference_sp_special_teams,parent_row_id,bigint,NO
+detailed_coach_season,cfbd_id,bigint,NO
+detailed_coach_season,games,integer,NO
+detailed_coach_season,wins,integer,NO
+detailed_coach_season,losses,integer,NO
+detailed_coach_season,ties,integer,NO
+detailed_coach_season,win_percentage,double precision,YES
+detailed_coach_season,coach_ref_id,bigint,NO
+detailed_coach_season,team_ref_id,bigint,NO
+detailed_coach_season,year,integer,NO
+detailed_coach_season,preseason_rank,integer,YES
+detailed_coach_season,postseason_rank,integer,YES
+detailed_coach_season,srs,double precision,YES
+detailed_coach_season,sp_overall,double precision,YES
+detailed_coach_season,sp_offense,double precision,YES
+detailed_coach_season,sp_defense,double precision,YES
+detailed_coach_season,team_metrics_ref_id,bigint,NO
+detailed_coach_season,recruiting_ref_id,bigint,NO
+detailed_coach_season,poll_resume_ref_id,bigint,YES
+detailed_coach_season,attribution_complete,boolean,NO
+detailed_coach_season,record_splits_ref_id,bigint,YES
+detailed_coach_season,scoring_ref_id,bigint,YES
+detailed_coach_season,cfp_ref_id,bigint,NO
+detailed_coach_season,draft_following_season_ref_id,bigint,YES
+draft_pick,cfbd_id,bigint,NO
+draft_pick,college_athlete_id,integer,YES
+draft_pick,nfl_athlete_id,integer,NO
+draft_pick,college_id,integer,NO
+draft_pick,college_team,text,NO
+draft_pick,college_conference,text,YES
+draft_pick,nfl_team_id,integer,NO
+draft_pick,nfl_team,text,NO
+draft_pick,year,integer,NO
+draft_pick,overall,integer,NO
+draft_pick,round,integer,NO
+draft_pick,pick,integer,NO
+draft_pick,name,text,NO
+draft_pick,position,text,NO
+draft_pick,height,double precision,YES
+draft_pick,weight,integer,YES
+draft_pick,pre_draft_ranking,integer,YES
+draft_pick,pre_draft_position_ranking,integer,YES
+draft_pick,pre_draft_grade,integer,YES
+draft_pick_hometown_info,cfbd_id,bigint,NO
+draft_pick_hometown_info,county_fips,text,YES
+draft_pick_hometown_info,longitude,text,YES
+draft_pick_hometown_info,latitude,text,YES
+draft_pick_hometown_info,country,text,YES
+draft_pick_hometown_info,state,text,YES
+draft_pick_hometown_info,city,text,YES
+draft_pick_hometown_info,parent_row_id,bigint,NO
+draft_position,cfbd_id,bigint,NO
+draft_position,name,text,NO
+draft_position,abbreviation,text,NO
+draft_team,cfbd_id,bigint,NO
+draft_team,location,text,NO
+draft_team,nickname,text,YES
+draft_team,display_name,text,YES
+draft_team,logo,text,YES
+drive,cfbd_id,bigint,NO
+drive,offense,text,NO
+drive,offense_conference,text,YES
+drive,defense,text,NO
+drive,defense_conference,text,YES
+drive,game_id,integer,NO
+drive,id,text,NO
+drive,drive_number,integer,YES
+drive,scoring,boolean,NO
+drive,start_period,integer,NO
+drive,start_yardline,integer,NO
+drive,start_yards_to_goal,integer,NO
+drive,end_period,integer,NO
+drive,end_yardline,integer,NO
+drive,end_yards_to_goal,integer,NO
+drive,plays,integer,NO
+drive,yards,integer,NO
+drive,drive_result,text,NO
+drive,is_home_offense,boolean,NO
+drive,start_offense_score,integer,NO
+drive,start_defense_score,integer,NO
+drive,end_offense_score,integer,NO
+drive,end_defense_score,integer,NO
+drive_elapsed,cfbd_id,bigint,NO
+drive_elapsed,seconds,integer,YES
+drive_elapsed,minutes,integer,YES
+drive_elapsed,parent_row_id,bigint,NO
+drive_end_time,cfbd_id,bigint,NO
+drive_end_time,seconds,integer,YES
+drive_end_time,minutes,integer,YES
+drive_end_time,parent_row_id,bigint,NO
+drive_start_time,cfbd_id,bigint,NO
+drive_start_time,seconds,integer,YES
+drive_start_time,minutes,integer,YES
+drive_start_time,parent_row_id,bigint,NO
+expanded_team_srs,cfbd_id,bigint,NO
+expanded_team_srs,year,integer,NO
+expanded_team_srs,team,text,NO
+expanded_team_srs,conference,text,YES
+expanded_team_srs,division,text,YES
+expanded_team_srs,rating,double precision,NO
+expanded_team_srs,ranking,integer,YES
+expanded_team_srs,classification,text,NO
+field_errors,cfbd_id,bigint,NO
+field_goal_ep,cfbd_id,bigint,NO
+field_goal_ep,yards_to_goal,integer,NO
+field_goal_ep,distance,integer,NO
+field_goal_ep,expected_points,double precision,NO
+free_preview_analysis,cfbd_id,bigint,NO
+free_preview_analysis,broadcasts_ref_id,bigint,NO
+free_preview_analysis,odds_ref_id,bigint,NO
+free_preview_analysis,home_ref_id,bigint,NO
+free_preview_analysis,away_ref_id,bigint,NO
+free_preview_analysis,series_ref_id,bigint,NO
+free_preview_team,cfbd_id,bigint,NO
+free_preview_team,team_id,integer,NO
+free_preview_team,season,integer,NO
+free_preview_team,record_ref_id,bigint,NO
+free_preview_team,ratings_ref_id,bigint,NO
+free_preview_team,statistics_ref_id,bigint,NO
+free_preview_team,key_players_ref_id,bigint,NO
+free_preview_team,recent_results_ref_id,bigint,NO
+game,cfbd_id,bigint,NO
+game,id,integer,NO
+game,season,integer,NO
+game,week,integer,NO
+game,season_type,text,NO
+game,start_date,timestamp with time zone,NO
+game,start_time_tbd,boolean,NO
+game,completed,boolean,NO
+game,neutral_site,boolean,NO
+game,conference_game,boolean,NO
+game,attendance,integer,YES
+game,venue_id,integer,YES
+game,venue,text,YES
+game,home_id,integer,NO
+game,home_team,text,NO
+game,home_conference,text,YES
+game,home_classification,text,YES
+game,home_points,integer,YES
+game,home_postgame_win_probability,double precision,YES
+game,home_pregame_elo,integer,YES
+game,home_postgame_elo,integer,YES
+game,away_id,integer,NO
+game,away_team,text,NO
+game,away_conference,text,YES
+game,away_classification,text,YES
+game,away_points,integer,YES
+game,away_postgame_win_probability,double precision,YES
+game,away_pregame_elo,integer,YES
+game,away_postgame_elo,integer,YES
+game,excitement_index,double precision,YES
+game,highlights,text,YES
+game,notes,text,YES
+game,playoff_ref_id,bigint,YES
+game_away_line_scores,cfbd_id,bigint,NO
+game_away_line_scores,position,integer,NO
+game_away_line_scores,value,double precision,NO
+game_away_line_scores,parent_row_id,bigint,NO
+game_away_line_scores,collection_position,integer,NO
+game_havoc_stats,cfbd_id,bigint,NO
+game_havoc_stats,game_id,integer,NO
+game_havoc_stats,season,integer,NO
+game_havoc_stats,season_type,text,NO
+game_havoc_stats,week,integer,NO
+game_havoc_stats,team,text,NO
+game_havoc_stats,conference,text,YES
+game_havoc_stats,opponent,text,NO
+game_havoc_stats,opponent_conference,text,YES
+game_havoc_stats_defense,cfbd_id,bigint,NO
+game_havoc_stats_defense,db_havoc_rate,double precision,NO
+game_havoc_stats_defense,front_seven_havoc_rate,double precision,NO
+game_havoc_stats_defense,havoc_rate,double precision,NO
+game_havoc_stats_defense,db_havoc_events,double precision,NO
+game_havoc_stats_defense,front_seven_havoc_events,double precision,NO
+game_havoc_stats_defense,total_havoc_events,double precision,NO
+game_havoc_stats_defense,total_plays,double precision,NO
+game_havoc_stats_defense,parent_row_id,bigint,NO
+game_havoc_stats_offense,cfbd_id,bigint,NO
+game_havoc_stats_offense,db_havoc_rate,double precision,NO
+game_havoc_stats_offense,front_seven_havoc_rate,double precision,NO
+game_havoc_stats_offense,havoc_rate,double precision,NO
+game_havoc_stats_offense,db_havoc_events,double precision,NO
+game_havoc_stats_offense,front_seven_havoc_events,double precision,NO
+game_havoc_stats_offense,total_havoc_events,double precision,NO
+game_havoc_stats_offense,total_plays,double precision,NO
+game_havoc_stats_offense,parent_row_id,bigint,NO
+game_home_line_scores,cfbd_id,bigint,NO
+game_home_line_scores,position,integer,NO
+game_home_line_scores,value,double precision,NO
+game_home_line_scores,parent_row_id,bigint,NO
+game_home_line_scores,collection_position,integer,NO
+game_line,cfbd_id,bigint,NO
+game_line,provider,text,NO
+game_line,spread,double precision,YES
+game_line,formatted_spread,text,NO
+game_line,spread_open,double precision,YES
+game_line,over_under,double precision,YES
+game_line,over_under_open,double precision,YES
+game_line,home_moneyline,double precision,YES
+game_line,away_moneyline,double precision,YES
+game_media,cfbd_id,bigint,NO
+game_media,id,integer,NO
+game_media,season,integer,NO
+game_media,week,integer,NO
+game_media,season_type,text,NO
+game_media,start_time,timestamp with time zone,NO
+game_media,is_start_time_tbd,boolean,NO
+game_media,home_team,text,NO
+game_media,home_conference,text,YES
+game_media,away_team,text,NO
+game_media,away_conference,text,YES
+game_media,media_type,text,NO
+game_media,outlet,text,NO
+game_player_stat_categories,cfbd_id,bigint,NO
+game_player_stat_categories,name,text,NO
+game_player_stat_player,cfbd_id,bigint,NO
+game_player_stat_player,id,text,NO
+game_player_stat_player,name,text,NO
+game_player_stat_player,stat,text,NO
+game_player_stat_types,cfbd_id,bigint,NO
+game_player_stat_types,name,text,NO
+game_player_stats,cfbd_id,bigint,NO
+game_player_stats,id,integer,NO
+game_player_stats_team,cfbd_id,bigint,NO
+game_player_stats_team,team,text,NO
+game_player_stats_team,conference,text,YES
+game_player_stats_team,home_away,text,NO
+game_player_stats_team,points,integer,YES
+game_playoff,cfbd_id,bigint,NO
+game_playoff,competition,text,NO
+game_playoff,format,text,NO
+game_playoff,round,text,NO
+game_playoff,round_name,text,NO
+game_playoff,bracket_slot,text,NO
+game_playoff,home_seed,integer,YES
+game_playoff,away_seed,integer,YES
+game_playoff,bowl_name,text,YES
+game_preview,cfbd_id,bigint,NO
+game_preview,assembled_at,timestamp with time zone,NO
+game_preview,game_ref_id,bigint,NO
+game_preview,availability,text,NO
+game_preview,reason,text,YES
+game_preview,analysis_ref_id,bigint,YES
+game_preview_error,cfbd_id,bigint,NO
+game_preview_error,message,text,NO
+game_preview_metadata,cfbd_id,bigint,NO
+game_preview_metadata,id,integer,NO
+game_preview_metadata,season,integer,NO
+game_preview_metadata,week,integer,NO
+game_preview_metadata,season_type,text,NO
+game_preview_metadata,start_date,timestamp with time zone,YES
+game_preview_metadata,start_time_tbd,boolean,YES
+game_preview_metadata,status,text,NO
+game_preview_metadata,status_checked_at,timestamp with time zone,NO
+game_preview_metadata,neutral_site,boolean,NO
+game_preview_metadata,conference_game,boolean,YES
+game_preview_metadata,venue_ref_id,bigint,YES
+game_preview_metadata,home_team_ref_id,bigint,NO
+game_preview_metadata,away_team_ref_id,bigint,NO
+game_preview_metadata,playoff_ref_id,bigint,YES
+game_schedule,cfbd_id,bigint,NO
+game_schedule,assembled_at,timestamp with time zone,NO
+game_schedule,selection,text,NO
+game_schedule,window_ref_id,bigint,YES
+game_schedule,following_window_ref_id,bigint,YES
+game_schedule_filters,cfbd_id,bigint,NO
+game_schedule_filters,conference,text,YES
+game_schedule_filters,classification,text,NO
+game_schedule_filters,parent_row_id,bigint,NO
+game_team_stats,cfbd_id,bigint,NO
+game_team_stats,id,integer,NO
+game_team_stats_team,cfbd_id,bigint,NO
+game_team_stats_team,team_id,integer,NO
+game_team_stats_team,team,text,NO
+game_team_stats_team,conference,text,YES
+game_team_stats_team,home_away,text,NO
+game_team_stats_team,points,integer,YES
+game_team_stats_team_stat,cfbd_id,bigint,NO
+game_team_stats_team_stat,category,text,NO
+game_team_stats_team_stat,stat,text,NO
+game_weather,cfbd_id,bigint,NO
+game_weather,id,integer,NO
+game_weather,season,integer,NO
+game_weather,week,integer,NO
+game_weather,season_type,text,NO
+game_weather,start_time,timestamp with time zone,NO
+game_weather,game_indoors,boolean,NO
+game_weather,home_team,text,NO
+game_weather,home_conference,text,YES
+game_weather,away_team,text,NO
+game_weather,away_conference,text,YES
+game_weather,venue_id,integer,NO
+game_weather,venue,text,NO
+game_weather,temperature,double precision,YES
+game_weather,dew_point,double precision,YES
+game_weather,humidity,double precision,YES
+game_weather,precipitation,double precision,YES
+game_weather,snowfall,double precision,YES
+game_weather,wind_direction,double precision,YES
+game_weather,wind_speed,double precision,YES
+game_weather,pressure,double precision,YES
+game_weather,weather_condition_code,double precision,YES
+game_weather,weather_condition,text,YES
+kicker_paar,cfbd_id,bigint,NO
+kicker_paar,year,integer,NO
+kicker_paar,athlete_id,text,NO
+kicker_paar,athlete_name,text,NO
+kicker_paar,team,text,NO
+kicker_paar,conference,text,NO
+kicker_paar,paar,double precision,NO
+kicker_paar,attempts,integer,NO
+link_advanced_box_score_players_passing,parent_row_id,bigint,NO
+link_advanced_box_score_players_passing,collection_position,integer,NO
+link_advanced_box_score_players_passing,target_row_id,bigint,NO
+link_advanced_box_score_players_ppa,parent_row_id,bigint,NO
+link_advanced_box_score_players_ppa,collection_position,integer,NO
+link_advanced_box_score_players_ppa,target_row_id,bigint,NO
+link_advanced_box_score_players_rushing,parent_row_id,bigint,NO
+link_advanced_box_score_players_rushing,collection_position,integer,NO
+link_advanced_box_score_players_rushing,target_row_id,bigint,NO
+link_advanced_box_score_players_usage,parent_row_id,bigint,NO
+link_advanced_box_score_players_usage,collection_position,integer,NO
+link_advanced_box_score_players_usage,target_row_id,bigint,NO
+link_advanced_box_score_teams_cumulative_ppa,parent_row_id,bigint,NO
+link_advanced_box_score_teams_cumulative_ppa,collection_position,integer,NO
+link_advanced_box_score_teams_cumulative_ppa,target_row_id,bigint,NO
+link_advanced_box_score_teams_explosiveness,parent_row_id,bigint,NO
+link_advanced_box_score_teams_explosiveness,collection_position,integer,NO
+link_advanced_box_score_teams_explosiveness,target_row_id,bigint,NO
+link_advanced_box_score_teams_field_position,parent_row_id,bigint,NO
+link_advanced_box_score_teams_field_position,collection_position,integer,NO
+link_advanced_box_score_teams_field_position,target_row_id,bigint,NO
+link_advanced_box_score_teams_havoc,parent_row_id,bigint,NO
+link_advanced_box_score_teams_havoc,collection_position,integer,NO
+link_advanced_box_score_teams_havoc,target_row_id,bigint,NO
+link_advanced_box_score_teams_passing,parent_row_id,bigint,NO
+link_advanced_box_score_teams_passing,collection_position,integer,NO
+link_advanced_box_score_teams_passing,target_row_id,bigint,NO
+link_advanced_box_score_teams_ppa,parent_row_id,bigint,NO
+link_advanced_box_score_teams_ppa,collection_position,integer,NO
+link_advanced_box_score_teams_ppa,target_row_id,bigint,NO
+link_advanced_box_score_teams_rushing,parent_row_id,bigint,NO
+link_advanced_box_score_teams_rushing,collection_position,integer,NO
+link_advanced_box_score_teams_rushing,target_row_id,bigint,NO
+link_advanced_box_score_teams_rushing_advanced,parent_row_id,bigint,NO
+link_advanced_box_score_teams_rushing_advanced,collection_position,integer,NO
+link_advanced_box_score_teams_rushing_advanced,target_row_id,bigint,NO
+link_advanced_box_score_teams_scoring_opportunities,parent_row_id,bigint,NO
+link_advanced_box_score_teams_scoring_opportunities,collection_position,integer,NO
+link_advanced_box_score_teams_scoring_opportunities,target_row_id,bigint,NO
+link_advanced_box_score_teams_success_rates,parent_row_id,bigint,NO
+link_advanced_box_score_teams_success_rates,collection_position,integer,NO
+link_advanced_box_score_teams_success_rates,target_row_id,bigint,NO
+link_betting_game_lines,parent_row_id,bigint,NO
+link_betting_game_lines,collection_position,integer,NO
+link_betting_game_lines,target_row_id,bigint,NO
+link_cfp_playoff_participants,parent_row_id,bigint,NO
+link_cfp_playoff_participants,collection_position,integer,NO
+link_cfp_playoff_participants,target_row_id,bigint,NO
+link_cfp_playoff_rounds,parent_row_id,bigint,NO
+link_cfp_playoff_rounds,collection_position,integer,NO
+link_cfp_playoff_rounds,target_row_id,bigint,NO
+link_coach_seasons,parent_row_id,bigint,NO
+link_coach_seasons,collection_position,integer,NO
+link_coach_seasons,target_row_id,bigint,NO
+link_game_player_stat_categories_types,parent_row_id,bigint,NO
+link_game_player_stat_categories_types,collection_position,integer,NO
+link_game_player_stat_categories_types,target_row_id,bigint,NO
+link_game_player_stat_types_athletes,parent_row_id,bigint,NO
+link_game_player_stat_types_athletes,collection_position,integer,NO
+link_game_player_stat_types_athletes,target_row_id,bigint,NO
+link_game_player_stats_team_categories,parent_row_id,bigint,NO
+link_game_player_stats_team_categories,collection_position,integer,NO
+link_game_player_stats_team_categories,target_row_id,bigint,NO
+link_game_player_stats_teams,parent_row_id,bigint,NO
+link_game_player_stats_teams,collection_position,integer,NO
+link_game_player_stats_teams,target_row_id,bigint,NO
+link_game_schedule_games,parent_row_id,bigint,NO
+link_game_schedule_games,collection_position,integer,NO
+link_game_schedule_games,target_row_id,bigint,NO
+link_game_team_stats_team_stats,parent_row_id,bigint,NO
+link_game_team_stats_team_stats,collection_position,integer,NO
+link_game_team_stats_team_stats,target_row_id,bigint,NO
+link_game_team_stats_teams,parent_row_id,bigint,NO
+link_game_team_stats_teams,collection_position,integer,NO
+link_game_team_stats_teams,target_row_id,bigint,NO
+link_live_game_drive_plays,parent_row_id,bigint,NO
+link_live_game_drive_plays,collection_position,integer,NO
+link_live_game_drive_plays,target_row_id,bigint,NO
+link_live_game_drives,parent_row_id,bigint,NO
+link_live_game_drives,collection_position,integer,NO
+link_live_game_drives,target_row_id,bigint,NO
+link_live_game_teams,parent_row_id,bigint,NO
+link_live_game_teams,collection_position,integer,NO
+link_live_game_teams,target_row_id,bigint,NO
+link_matchup_games,parent_row_id,bigint,NO
+link_matchup_games,collection_position,integer,NO
+link_matchup_games,target_row_id,bigint,NO
+link_player_search_result_team_stints,parent_row_id,bigint,NO
+link_player_search_result_team_stints,collection_position,integer,NO
+link_player_search_result_team_stints,target_row_id,bigint,NO
+link_player_season_overview_box_score_stats_categories,parent_row_id,bigint,NO
+link_player_season_overview_box_score_stats_categories,collection_position,integer,NO
+link_player_season_overview_box_score_stats_categories,target_row_id,bigint,NO
+link_player_season_overview_category_stats,parent_row_id,bigint,NO
+link_player_season_overview_category_stats,collection_position,integer,NO
+link_player_season_overview_category_stats,target_row_id,bigint,NO
+link_playoff_matchup_slots,parent_row_id,bigint,NO
+link_playoff_matchup_slots,collection_position,integer,NO
+link_playoff_matchup_slots,target_row_id,bigint,NO
+link_playoff_round_record_matchups,parent_row_id,bigint,NO
+link_playoff_round_record_matchups,collection_position,integer,NO
+link_playoff_round_record_matchups,target_row_id,bigint,NO
+link_poll_ranks,parent_row_id,bigint,NO
+link_poll_ranks,collection_position,integer,NO
+link_poll_ranks,target_row_id,bigint,NO
+link_poll_week_polls,parent_row_id,bigint,NO
+link_poll_week_polls,collection_position,integer,NO
+link_poll_week_polls,target_row_id,bigint,NO
+link_preview_section_preview_broadcast_array_data,parent_row_id,bigint,NO
+link_preview_section_preview_broadcast_array_data,collection_position,integer,NO
+link_preview_section_preview_broadcast_array_data,target_row_id,bigint,NO
+link_preview_section_preview_key_player_array_data,parent_row_id,bigint,NO
+link_preview_section_preview_key_player_array_data,collection_position,integer,NO
+link_preview_section_preview_key_player_array_data,target_row_id,bigint,NO
+link_preview_section_preview_kicker_paar_array_data,parent_row_id,bigint,NO
+link_preview_section_preview_kicker_paar_array_data,collection_position,integer,NO
+link_preview_section_preview_kicker_paar_array_data,target_row_id,bigint,NO
+link_preview_section_preview_player_wepa_array_data,parent_row_id,bigint,NO
+link_preview_section_preview_player_wepa_array_data,collection_position,integer,NO
+link_preview_section_preview_player_wepa_array_data,target_row_id,bigint,NO
+link_preview_section_recent_result_array_data,parent_row_id,bigint,NO
+link_preview_section_recent_result_array_data,collection_position,integer,NO
+link_preview_section_recent_result_array_data,target_row_id,bigint,NO
+link_series_history_recent_meetings,parent_row_id,bigint,NO
+link_series_history_recent_meetings,collection_position,integer,NO
+link_series_history_recent_meetings,target_row_id,bigint,NO
+link_team_season_overview_players_ppa,parent_row_id,bigint,NO
+link_team_season_overview_players_ppa,collection_position,integer,NO
+link_team_season_overview_players_ppa,target_row_id,bigint,NO
+link_team_season_overview_players_usage,parent_row_id,bigint,NO
+link_team_season_overview_players_usage,collection_position,integer,NO
+link_team_season_overview_players_usage,target_row_id,bigint,NO
+link_user_usage_recent_requests,parent_row_id,bigint,NO
+link_user_usage_recent_requests,collection_position,integer,NO
+link_user_usage_recent_requests,target_row_id,bigint,NO
+link_user_usage_top_endpoints,parent_row_id,bigint,NO
+link_user_usage_top_endpoints,collection_position,integer,NO
+link_user_usage_top_endpoints,target_row_id,bigint,NO
+live_game,cfbd_id,bigint,NO
+live_game,id,integer,NO
+live_game,status,text,NO
+live_game,period,integer,YES
+live_game,clock,text,NO
+live_game,possession,text,NO
+live_game,down,integer,YES
+live_game,distance,integer,YES
+live_game,yards_to_goal,integer,YES
+live_game_drive,cfbd_id,bigint,NO
+live_game_drive,id,text,NO
+live_game_drive,offense_id,integer,NO
+live_game_drive,offense,text,NO
+live_game_drive,defense_id,integer,NO
+live_game_drive,defense,text,NO
+live_game_drive,play_count,integer,NO
+live_game_drive,yards,integer,NO
+live_game_drive,start_period,integer,NO
+live_game_drive,start_clock,text,YES
+live_game_drive,start_yards_to_goal,integer,NO
+live_game_drive,end_period,integer,YES
+live_game_drive,end_clock,text,YES
+live_game_drive,end_yards_to_goal,integer,YES
+live_game_drive,duration,text,YES
+live_game_drive,scoring_opportunity,boolean,NO
+live_game_drive,result,text,NO
+live_game_drive,points_gained,integer,NO
+live_game_play,cfbd_id,bigint,NO
+live_game_play,id,text,NO
+live_game_play,home_score,integer,NO
+live_game_play,away_score,integer,NO
+live_game_play,period,integer,NO
+live_game_play,clock,text,NO
+live_game_play,wall_clock,timestamp with time zone,NO
+live_game_play,team_id,integer,NO
+live_game_play,team,text,NO
+live_game_play,down,integer,NO
+live_game_play,distance,integer,NO
+live_game_play,yards_to_goal,integer,NO
+live_game_play,yards_gained,integer,NO
+live_game_play,play_type_id,integer,NO
+live_game_play,play_type,text,NO
+live_game_play,epa,double precision,YES
+live_game_play,garbage_time,boolean,NO
+live_game_play,success,boolean,NO
+live_game_play,rush_pass,text,NO
+live_game_play,down_type,text,NO
+live_game_play,play_text,text,NO
+live_game_team,cfbd_id,bigint,NO
+live_game_team,team_id,integer,NO
+live_game_team,team,text,NO
+live_game_team,home_away,text,NO
+live_game_team,points,integer,NO
+live_game_team,drives,integer,NO
+live_game_team,scoring_opportunities,integer,NO
+live_game_team,points_per_opportunity,double precision,NO
+live_game_team,average_start_yard_line,double precision,YES
+live_game_team,plays,integer,NO
+live_game_team,line_yards,double precision,NO
+live_game_team,line_yards_per_rush,double precision,NO
+live_game_team,second_level_yards,double precision,NO
+live_game_team,second_level_yards_per_rush,double precision,NO
+live_game_team,open_field_yards,double precision,NO
+live_game_team,open_field_yards_per_rush,double precision,NO
+live_game_team,epa_per_play,double precision,NO
+live_game_team,total_epa,double precision,NO
+live_game_team,passing_epa,double precision,NO
+live_game_team,epa_per_pass,double precision,NO
+live_game_team,rushing_epa,double precision,NO
+live_game_team,epa_per_rush,double precision,NO
+live_game_team,success_rate,double precision,NO
+live_game_team,standard_down_success_rate,double precision,NO
+live_game_team,passing_down_success_rate,double precision,NO
+live_game_team,explosiveness,double precision,NO
+live_game_team,deserve_to_win,double precision,YES
+live_game_team_line_scores,cfbd_id,bigint,NO
+live_game_team_line_scores,position,integer,NO
+live_game_team_line_scores,value,integer,NO
+live_game_team_line_scores,parent_row_id,bigint,NO
+live_game_team_line_scores,collection_position,integer,NO
+matchup,cfbd_id,bigint,NO
+matchup,team1,text,NO
+matchup,team2,text,NO
+matchup,start_year,integer,YES
+matchup,end_year,integer,YES
+matchup,team1_wins,integer,NO
+matchup,team2_wins,integer,NO
+matchup,ties,integer,NO
+matchup_game,cfbd_id,bigint,NO
+matchup_game,season,integer,NO
+matchup_game,week,integer,NO
+matchup_game,season_type,text,NO
+matchup_game,date,text,NO
+matchup_game,neutral_site,boolean,NO
+matchup_game,venue,text,YES
+matchup_game,home_team,text,NO
+matchup_game,home_score,integer,YES
+matchup_game,away_team,text,NO
+matchup_game,away_score,integer,YES
+matchup_game,winner,text,YES
+nfl_team,nfl_team_id,integer,NO
+nfl_team,name,text,NO
+nfl_team,location,text,NO
+nfl_team,nickname,text,YES
+nfl_team,display_name,text,YES
+nfl_team,logo,text,YES
+passing_location_production,cfbd_id,bigint,NO
+passing_location_production,attempts,integer,NO
+passing_location_production,completions,integer,NO
+passing_location_production,incompletions,integer,NO
+passing_location_production,interceptions,integer,NO
+passing_location_production,completion_rate,double precision,YES
+passing_location_production,air_yards_attempts_available,integer,NO
+passing_location_production,total_air_yards,integer,YES
+passing_location_production,average_depth_of_target,double precision,YES
+passing_location_production,total_yards_attempts_available,integer,NO
+passing_location_production,total_yards,integer,YES
+passing_location_production,yards_after_catch_attempts_available,integer,NO
+passing_location_production,total_yards_after_catch,integer,YES
+passing_location_production,average_yards_after_catch,double precision,YES
+passing_location_production,success_rate,double precision,NO
+passing_location_production,ppa,double precision,NO
+passing_location_production,total_ppa,double precision,NO
+passing_location_production,explosiveness,double precision,NO
+passing_location_production,ppa_attempts_available,integer,NO
+passing_location_production,success_attempts_available,integer,NO
+passing_location_production,successful_attempts,integer,NO
+passing_location_production,successful_ppa_attempts_available,integer,NO
+passing_location_production,yards_per_attempt,double precision,YES
+passing_location_production,air_yards_per_attempt,double precision,YES
+passing_locations,cfbd_id,bigint,NO
+passing_locations,short_left_ref_id,bigint,NO
+passing_locations,short_middle_ref_id,bigint,NO
+passing_locations,short_right_ref_id,bigint,NO
+passing_locations,deep_left_ref_id,bigint,NO
+passing_locations,deep_middle_ref_id,bigint,NO
+passing_locations,deep_right_ref_id,bigint,NO
+passing_locations,unknown_ref_id,bigint,NO
+passing_play,cfbd_id,bigint,NO
+passing_play,game_id,integer,NO
+passing_play,play_id,text,NO
+passing_play,drive_id,text,NO
+passing_play,season,integer,NO
+passing_play,week,integer,NO
+passing_play,season_type,text,NO
+passing_play,offense_id,integer,NO
+passing_play,offense,text,NO
+passing_play,offense_conference,text,YES
+passing_play,defense_id,integer,NO
+passing_play,defense,text,NO
+passing_play,defense_conference,text,YES
+passing_play,period,integer,NO
+passing_play,clock_ref_id,bigint,NO
+passing_play,down,integer,NO
+passing_play,distance,integer,NO
+passing_play,play_text,text,YES
+passing_play,passer_id,text,YES
+passing_play,passer,text,YES
+passing_play,target_id,text,YES
+passing_play,target,text,YES
+passing_play,outcome,text,NO
+passing_play,air_yards,integer,YES
+passing_play,pass_depth,text,YES
+passing_play,pass_direction,text,YES
+passing_play,pass_location,text,YES
+passing_play,total_yards,integer,YES
+passing_play,yards_after_catch,integer,YES
+passing_play,start_yardline,integer,NO
+passing_play,start_yards_to_goal,integer,NO
+passing_play,target_yards_to_goal,integer,YES
+passing_play,is_spike,boolean,NO
+passing_play,is_throwaway,boolean,NO
+passing_play,is_intentional_grounding,boolean,NO
+passing_play,completion_probability,double precision,YES
+passing_play,cpoe,double precision,YES
+passing_play,parse_status,text,NO
+passing_play,ppa,double precision,YES
+passing_play,success,boolean,YES
+passing_play,location_analysis_eligible,boolean,NO
+passing_play_clock,cfbd_id,bigint,NO
+passing_play_clock,minutes,integer,NO
+passing_play_clock,seconds,integer,NO
+passing_production,cfbd_id,bigint,NO
+passing_production,attempts,integer,NO
+passing_production,completions,integer,NO
+passing_production,incompletions,integer,NO
+passing_production,interceptions,integer,NO
+passing_production,completion_rate,double precision,YES
+passing_production,air_yards_attempts_available,integer,NO
+passing_production,total_air_yards,integer,YES
+passing_production,average_depth_of_target,double precision,YES
+passing_production,total_yards_attempts_available,integer,NO
+passing_production,total_yards,integer,YES
+passing_production,yards_after_catch_attempts_available,integer,NO
+passing_production,total_yards_after_catch,integer,YES
+passing_production,average_yards_after_catch,double precision,YES
+passing_production,success_rate,double precision,NO
+passing_production,ppa,double precision,NO
+passing_production,total_ppa,double precision,NO
+passing_production,explosiveness,double precision,NO
+passing_production,ppa_attempts_available,integer,NO
+passing_production,success_attempts_available,integer,NO
+passing_production,successful_attempts,integer,NO
+passing_production,successful_ppa_attempts_available,integer,NO
+passing_production,cpoe_attempts_available,integer,NO
+passing_production,cpoe_completions,integer,NO
+passing_production,expected_completions,double precision,YES
+passing_production,expected_completion_rate,double precision,YES
+passing_production,cpoe,double precision,YES
+passing_production,location_eligible_attempts,integer,NO
+passing_production,location_available_attempts,integer,NO
+passing_production,locations_ref_id,bigint,NO
+pick_kicker_paar_exclude_keyof_kicker_paar_attempts,cfbd_id,bigint,NO
+pick_kicker_paar_exclude_keyof_kicker_paar_attempts,team,text,NO
+pick_kicker_paar_exclude_keyof_kicker_paar_attempts,year,integer,NO
+pick_kicker_paar_exclude_keyof_kicker_paar_attempts,athlete_id,text,NO
+pick_kicker_paar_exclude_keyof_kicker_paar_attempts,athlete_name,text,NO
+pick_kicker_paar_exclude_keyof_kicker_paar_attempts,conference,text,NO
+pick_kicker_paar_exclude_keyof_kicker_paar_attempts,paar,double precision,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,cfbd_id,bigint,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,team,text,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,year,integer,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,athlete_id,text,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,athlete_name,text,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,position,text,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,conference,text,NO
+pick_player_weighted_epa_exclude_keyof_player_weighted_epa_play,wepa,double precision,NO
+play,cfbd_id,bigint,NO
+play,id,text,NO
+play,drive_id,text,NO
+play,game_id,integer,NO
+play,drive_number,integer,YES
+play,play_number,integer,YES
+play,offense,text,NO
+play,offense_conference,text,YES
+play,offense_score,integer,NO
+play,defense,text,NO
+play,home,text,NO
+play,away,text,NO
+play,defense_conference,text,YES
+play,defense_score,integer,NO
+play,period,integer,NO
+play,offense_timeouts,integer,YES
+play,defense_timeouts,integer,YES
+play,yardline,integer,NO
+play,yards_to_goal,integer,NO
+play,down,integer,NO
+play,distance,integer,NO
+play,yards_gained,integer,NO
+play,scoring,boolean,NO
+play,play_type,text,NO
+play,play_text,text,YES
+play,ppa,double precision,YES
+play,wallclock,text,YES
+play_clock,cfbd_id,bigint,NO
+play_clock,seconds,integer,YES
+play_clock,minutes,integer,YES
+play_clock,parent_row_id,bigint,NO
+play_stat,cfbd_id,bigint,NO
+play_stat,game_id,double precision,NO
+play_stat,season,double precision,NO
+play_stat,week,double precision,NO
+play_stat,team,text,NO
+play_stat,conference,text,NO
+play_stat,opponent,text,NO
+play_stat,team_score,double precision,NO
+play_stat,opponent_score,double precision,NO
+play_stat,drive_id,text,NO
+play_stat,play_id,text,NO
+play_stat,period,double precision,NO
+play_stat,yards_to_goal,double precision,NO
+play_stat,down,double precision,NO
+play_stat,distance,double precision,NO
+play_stat,athlete_id,text,NO
+play_stat,athlete_name,text,NO
+play_stat,stat_type,text,NO
+play_stat,stat,double precision,NO
+play_stat_clock,cfbd_id,bigint,NO
+play_stat_clock,seconds,double precision,YES
+play_stat_clock,minutes,double precision,YES
+play_stat_clock,parent_row_id,bigint,NO
+play_stat_type,cfbd_id,bigint,NO
+play_stat_type,id,integer,NO
+play_stat_type,name,text,NO
+play_type,cfbd_id,bigint,NO
+play_type,id,integer,NO
+play_type,text,text,NO
+play_type,abbreviation,text,YES
+play_win_probability,cfbd_id,bigint,NO
+play_win_probability,game_id,integer,NO
+play_win_probability,play_id,text,NO
+play_win_probability,play_text,text,NO
+play_win_probability,home_id,integer,NO
+play_win_probability,home,text,NO
+play_win_probability,away_id,integer,NO
+play_win_probability,away,text,NO
+play_win_probability,spread,double precision,NO
+play_win_probability,home_ball,boolean,NO
+play_win_probability,home_score,integer,NO
+play_win_probability,away_score,integer,NO
+play_win_probability,yard_line,integer,NO
+play_win_probability,down,integer,NO
+play_win_probability,distance,integer,NO
+play_win_probability,home_win_probability,double precision,NO
+play_win_probability,play_number,integer,NO
+player,id,text,NO
+player_game_predicted_points_added,cfbd_id,bigint,NO
+player_game_predicted_points_added,game_id,integer,NO
+player_game_predicted_points_added,season,integer,NO
+player_game_predicted_points_added,week,integer,NO
+player_game_predicted_points_added,season_type,text,NO
+player_game_predicted_points_added,id,text,NO
+player_game_predicted_points_added,name,text,NO
+player_game_predicted_points_added,position,text,NO
+player_game_predicted_points_added,team,text,NO
+player_game_predicted_points_added,opponent,text,NO
+player_game_predicted_points_added_average_ppa,cfbd_id,bigint,NO
+player_game_predicted_points_added_average_ppa,rush,double precision,YES
+player_game_predicted_points_added_average_ppa,pass,double precision,YES
+player_game_predicted_points_added_average_ppa,all,double precision,NO
+player_game_predicted_points_added_average_ppa,parent_row_id,bigint,NO
+player_game_success_rate,cfbd_id,bigint,NO
+player_game_success_rate,season,integer,NO
+player_game_success_rate,season_type,text,NO
+player_game_success_rate,week,integer,NO
+player_game_success_rate,game_id,integer,NO
+player_game_success_rate,id,text,NO
+player_game_success_rate,name,text,NO
+player_game_success_rate,position,text,NO
+player_game_success_rate,team,text,NO
+player_game_success_rate,conference,text,NO
+player_game_success_rate,opponent,text,NO
+player_game_success_rate,passing_ref_id,bigint,NO
+player_game_success_rate,rushing_ref_id,bigint,NO
+player_game_usage,cfbd_id,bigint,NO
+player_game_usage,total,double precision,NO
+player_game_usage,quarter1,double precision,YES
+player_game_usage,quarter2,double precision,YES
+player_game_usage,quarter3,double precision,YES
+player_game_usage,quarter4,double precision,YES
+player_game_usage,rushing,double precision,NO
+player_game_usage,passing,double precision,NO
+player_game_usage,player,text,NO
+player_game_usage,team,text,NO
+player_game_usage,position,text,NO
+player_passing_game,cfbd_id,bigint,NO
+player_passing_game,attempts,integer,NO
+player_passing_game,completions,integer,NO
+player_passing_game,incompletions,integer,NO
+player_passing_game,interceptions,integer,NO
+player_passing_game,completion_rate,double precision,YES
+player_passing_game,air_yards_attempts_available,integer,NO
+player_passing_game,total_air_yards,integer,YES
+player_passing_game,average_depth_of_target,double precision,YES
+player_passing_game,total_yards_attempts_available,integer,NO
+player_passing_game,total_yards,integer,YES
+player_passing_game,yards_after_catch_attempts_available,integer,NO
+player_passing_game,total_yards_after_catch,integer,YES
+player_passing_game,average_yards_after_catch,double precision,YES
+player_passing_game,success_rate,double precision,NO
+player_passing_game,ppa,double precision,NO
+player_passing_game,total_ppa,double precision,NO
+player_passing_game,explosiveness,double precision,NO
+player_passing_game,ppa_attempts_available,integer,NO
+player_passing_game,success_attempts_available,integer,NO
+player_passing_game,successful_attempts,integer,NO
+player_passing_game,successful_ppa_attempts_available,integer,NO
+player_passing_game,cpoe_attempts_available,integer,NO
+player_passing_game,cpoe_completions,integer,NO
+player_passing_game,expected_completions,double precision,YES
+player_passing_game,expected_completion_rate,double precision,YES
+player_passing_game,cpoe,double precision,YES
+player_passing_game,location_eligible_attempts,integer,NO
+player_passing_game,location_available_attempts,integer,NO
+player_passing_game,locations_ref_id,bigint,NO
+player_passing_game,game_id,integer,NO
+player_passing_game,season,integer,NO
+player_passing_game,week,integer,NO
+player_passing_game,season_type,text,NO
+player_passing_game,player_id,text,NO
+player_passing_game,player,text,NO
+player_passing_game,team,text,NO
+player_passing_game,conference,text,YES
+player_passing_game,opponent,text,NO
+player_passing_season,cfbd_id,bigint,NO
+player_passing_season,attempts,integer,NO
+player_passing_season,completions,integer,NO
+player_passing_season,incompletions,integer,NO
+player_passing_season,interceptions,integer,NO
+player_passing_season,completion_rate,double precision,YES
+player_passing_season,air_yards_attempts_available,integer,NO
+player_passing_season,total_air_yards,integer,YES
+player_passing_season,average_depth_of_target,double precision,YES
+player_passing_season,total_yards_attempts_available,integer,NO
+player_passing_season,total_yards,integer,YES
+player_passing_season,yards_after_catch_attempts_available,integer,NO
+player_passing_season,total_yards_after_catch,integer,YES
+player_passing_season,average_yards_after_catch,double precision,YES
+player_passing_season,success_rate,double precision,NO
+player_passing_season,ppa,double precision,NO
+player_passing_season,total_ppa,double precision,NO
+player_passing_season,explosiveness,double precision,NO
+player_passing_season,ppa_attempts_available,integer,NO
+player_passing_season,success_attempts_available,integer,NO
+player_passing_season,successful_attempts,integer,NO
+player_passing_season,successful_ppa_attempts_available,integer,NO
+player_passing_season,cpoe_attempts_available,integer,NO
+player_passing_season,cpoe_completions,integer,NO
+player_passing_season,expected_completions,double precision,YES
+player_passing_season,expected_completion_rate,double precision,YES
+player_passing_season,cpoe,double precision,YES
+player_passing_season,location_eligible_attempts,integer,NO
+player_passing_season,location_available_attempts,integer,NO
+player_passing_season,locations_ref_id,bigint,NO
+player_passing_season,season,integer,NO
+player_passing_season,player_id,text,NO
+player_passing_season,player,text,NO
+player_passing_season,team,text,NO
+player_passing_season,conference,text,YES
+player_ppa,cfbd_id,bigint,NO
+player_ppa,player,text,NO
+player_ppa,team,text,NO
+player_ppa,position,text,NO
+player_ppa,average_ref_id,bigint,NO
+player_ppa,cumulative_ref_id,bigint,NO
+player_ppachart_item,cfbd_id,bigint,NO
+player_ppachart_item,play_number,integer,NO
+player_ppachart_item,avg_ppa,double precision,NO
+player_punt_return_production,cfbd_id,bigint,NO
+player_punt_return_production,returns,integer,NO
+player_punt_return_production,return_yards_available,integer,NO
+player_punt_return_production,return_yards,integer,YES
+player_punt_return_production,yards_per_return,double precision,YES
+player_punt_return_production,longest_return,integer,YES
+player_punt_return_production,returns20_plus,integer,NO
+player_punt_return_production,return_touchdowns,integer,NO
+player_punt_return_production,fair_catches,integer,NO
+player_punt_return_production,muffs,integer,NO
+player_punt_return_production,blocks,integer,NO
+player_punting_game,cfbd_id,bigint,NO
+player_punting_game,game_id,integer,NO
+player_punting_game,season,integer,NO
+player_punting_game,week,integer,NO
+player_punting_game,season_type,text,NO
+player_punting_game,player_id,text,NO
+player_punting_game,player,text,NO
+player_punting_game,team,text,NO
+player_punting_game,conference,text,YES
+player_punting_game,opponent,text,NO
+player_punting_game,punting_ref_id,bigint,YES
+player_punting_game,returning_ref_id,bigint,YES
+player_punting_production,cfbd_id,bigint,NO
+player_punting_production,punts,integer,NO
+player_punting_production,punt_yards_available,integer,NO
+player_punting_production,punt_yards,integer,YES
+player_punting_production,yards_per_punt,double precision,YES
+player_punting_production,longest_punt,integer,YES
+player_punting_production,punts50_plus,integer,NO
+player_punting_production,net_punt_yards_available,integer,NO
+player_punting_production,net_punt_yards,integer,YES
+player_punting_production,net_yards_per_punt,double precision,YES
+player_punting_production,touchbacks,integer,NO
+player_punting_production,fair_catches,integer,NO
+player_punting_production,out_of_bounds,integer,NO
+player_punting_production,downed,integer,NO
+player_punting_production,inside20,integer,NO
+player_punting_production,blocked,integer,NO
+player_punting_season,cfbd_id,bigint,NO
+player_punting_season,season,integer,NO
+player_punting_season,player_id,text,NO
+player_punting_season,player,text,NO
+player_punting_season,team,text,NO
+player_punting_season,conference,text,YES
+player_punting_season,punting_ref_id,bigint,YES
+player_punting_season,returning_ref_id,bigint,YES
+player_rushing_game,cfbd_id,bigint,NO
+player_rushing_game,attempts,integer,NO
+player_rushing_game,rushing_yards_available,integer,NO
+player_rushing_game,total_rushing_yards,integer,YES
+player_rushing_game,yards_per_carry,double precision,YES
+player_rushing_game,individual_attempts,integer,NO
+player_rushing_game,unattributed_attempts,integer,NO
+player_rushing_game,sacks,integer,NO
+player_rushing_game,kneels,integer,NO
+player_rushing_game,team_rushes,integer,NO
+player_rushing_game,multi_carrier_attempts,integer,NO
+player_rushing_game,direction_eligible_attempts,integer,NO
+player_rushing_game,direction_available_attempts,integer,NO
+player_rushing_game,success_rate,double precision,NO
+player_rushing_game,ppa,double precision,NO
+player_rushing_game,total_ppa,double precision,NO
+player_rushing_game,line_yards,double precision,NO
+player_rushing_game,line_yards_total,double precision,NO
+player_rushing_game,second_level_yards,double precision,NO
+player_rushing_game,second_level_yards_total,double precision,NO
+player_rushing_game,open_field_yards,double precision,NO
+player_rushing_game,open_field_yards_total,double precision,NO
+player_rushing_game,stuff_rate,double precision,NO
+player_rushing_game,power_success,double precision,NO
+player_rushing_game,explosiveness,double precision,NO
+player_rushing_game,game_id,integer,NO
+player_rushing_game,season,integer,NO
+player_rushing_game,week,integer,NO
+player_rushing_game,season_type,text,NO
+player_rushing_game,player_id,text,NO
+player_rushing_game,player,text,NO
+player_rushing_game,team,text,NO
+player_rushing_game,conference,text,YES
+player_rushing_game,opponent,text,NO
+player_rushing_game_directions,cfbd_id,bigint,NO
+player_rushing_game_directions,unknown_ref_id,bigint,NO
+player_rushing_game_directions,right_ref_id,bigint,NO
+player_rushing_game_directions,middle_ref_id,bigint,NO
+player_rushing_game_directions,left_ref_id,bigint,NO
+player_rushing_game_directions,parent_row_id,bigint,NO
+player_rushing_season,cfbd_id,bigint,NO
+player_rushing_season,attempts,integer,NO
+player_rushing_season,rushing_yards_available,integer,NO
+player_rushing_season,total_rushing_yards,integer,YES
+player_rushing_season,yards_per_carry,double precision,YES
+player_rushing_season,individual_attempts,integer,NO
+player_rushing_season,unattributed_attempts,integer,NO
+player_rushing_season,sacks,integer,NO
+player_rushing_season,kneels,integer,NO
+player_rushing_season,team_rushes,integer,NO
+player_rushing_season,multi_carrier_attempts,integer,NO
+player_rushing_season,direction_eligible_attempts,integer,NO
+player_rushing_season,direction_available_attempts,integer,NO
+player_rushing_season,success_rate,double precision,NO
+player_rushing_season,ppa,double precision,NO
+player_rushing_season,total_ppa,double precision,NO
+player_rushing_season,line_yards,double precision,NO
+player_rushing_season,line_yards_total,double precision,NO
+player_rushing_season,second_level_yards,double precision,NO
+player_rushing_season,second_level_yards_total,double precision,NO
+player_rushing_season,open_field_yards,double precision,NO
+player_rushing_season,open_field_yards_total,double precision,NO
+player_rushing_season,stuff_rate,double precision,NO
+player_rushing_season,power_success,double precision,NO
+player_rushing_season,explosiveness,double precision,NO
+player_rushing_season,season,integer,NO
+player_rushing_season,player_id,text,NO
+player_rushing_season,player,text,NO
+player_rushing_season,team,text,NO
+player_rushing_season,conference,text,YES
+player_rushing_season_directions,cfbd_id,bigint,NO
+player_rushing_season_directions,unknown_ref_id,bigint,NO
+player_rushing_season_directions,right_ref_id,bigint,NO
+player_rushing_season_directions,middle_ref_id,bigint,NO
+player_rushing_season_directions,left_ref_id,bigint,NO
+player_rushing_season_directions,parent_row_id,bigint,NO
+player_search_result,cfbd_id,bigint,NO
+player_search_result,id,text,NO
+player_search_result,team,text,NO
+player_search_result,name,text,NO
+player_search_result,first_name,text,YES
+player_search_result,last_name,text,YES
+player_search_result,weight,integer,YES
+player_search_result,height,double precision,YES
+player_search_result,jersey,integer,YES
+player_search_result,position,text,NO
+player_search_result,hometown,text,NO
+player_search_result,team_color,text,NO
+player_search_result,team_color_secondary,text,NO
+player_search_result,active_start_year,integer,YES
+player_search_result,active_end_year,integer,YES
+player_search_team_stint,cfbd_id,bigint,NO
+player_search_team_stint,team,text,NO
+player_search_team_stint,start_year,integer,YES
+player_search_team_stint,end_year,integer,YES
+player_season_overview,cfbd_id,bigint,NO
+player_season_overview,season,integer,NO
+player_season_overview,id,text,NO
+player_season_overview,name,text,NO
+player_season_overview,position,text,NO
+player_season_overview,team,text,NO
+player_season_overview,conference,text,NO
+player_season_overview,games,integer,NO
+player_season_overview,ppa_ref_id,bigint,YES
+player_season_overview_box_score_stats,cfbd_id,bigint,NO
+player_season_overview_box_score_stats,parent_row_id,bigint,NO
+player_season_overview_category,cfbd_id,bigint,NO
+player_season_overview_category,name,text,NO
+player_season_overview_ppa,cfbd_id,bigint,NO
+player_season_overview_ppa_average,cfbd_id,bigint,NO
+player_season_overview_ppa_average,passing_downs,double precision,YES
+player_season_overview_ppa_average,standard_downs,double precision,YES
+player_season_overview_ppa_average,third_down,double precision,YES
+player_season_overview_ppa_average,second_down,double precision,YES
+player_season_overview_ppa_average,first_down,double precision,YES
+player_season_overview_ppa_average,rush,double precision,YES
+player_season_overview_ppa_average,pass,double precision,YES
+player_season_overview_ppa_average,all,double precision,NO
+player_season_overview_ppa_average,parent_row_id,bigint,NO
+player_season_overview_ppa_total,cfbd_id,bigint,NO
+player_season_overview_ppa_total,passing_downs,double precision,YES
+player_season_overview_ppa_total,standard_downs,double precision,YES
+player_season_overview_ppa_total,third_down,double precision,YES
+player_season_overview_ppa_total,second_down,double precision,YES
+player_season_overview_ppa_total,first_down,double precision,YES
+player_season_overview_ppa_total,rush,double precision,YES
+player_season_overview_ppa_total,pass,double precision,YES
+player_season_overview_ppa_total,all,double precision,NO
+player_season_overview_ppa_total,parent_row_id,bigint,NO
+player_season_overview_stat,cfbd_id,bigint,NO
+player_season_overview_stat,name,text,NO
+player_season_overview_stat,value,text,NO
+player_season_overview_usage,cfbd_id,bigint,NO
+player_season_overview_usage,passing_downs,double precision,YES
+player_season_overview_usage,standard_downs,double precision,YES
+player_season_overview_usage,third_down,double precision,YES
+player_season_overview_usage,second_down,double precision,YES
+player_season_overview_usage,first_down,double precision,YES
+player_season_overview_usage,rush,double precision,YES
+player_season_overview_usage,pass,double precision,YES
+player_season_overview_usage,overall,double precision,YES
+player_season_overview_usage,parent_row_id,bigint,NO
+player_season_predicted_points_added,cfbd_id,bigint,NO
+player_season_predicted_points_added,season,integer,NO
+player_season_predicted_points_added,id,text,NO
+player_season_predicted_points_added,name,text,NO
+player_season_predicted_points_added,position,text,NO
+player_season_predicted_points_added,team,text,NO
+player_season_predicted_points_added,conference,text,NO
+player_season_predicted_points_added_average_ppa,cfbd_id,bigint,NO
+player_season_predicted_points_added_average_ppa,passing_downs,double precision,YES
+player_season_predicted_points_added_average_ppa,standard_downs,double precision,YES
+player_season_predicted_points_added_average_ppa,third_down,double precision,YES
+player_season_predicted_points_added_average_ppa,second_down,double precision,YES
+player_season_predicted_points_added_average_ppa,first_down,double precision,YES
+player_season_predicted_points_added_average_ppa,rush,double precision,YES
+player_season_predicted_points_added_average_ppa,pass,double precision,YES
+player_season_predicted_points_added_average_ppa,all,double precision,NO
+player_season_predicted_points_added_average_ppa,parent_row_id,bigint,NO
+player_season_predicted_points_added_total_ppa,cfbd_id,bigint,NO
+player_season_predicted_points_added_total_ppa,passing_downs,double precision,YES
+player_season_predicted_points_added_total_ppa,standard_downs,double precision,YES
+player_season_predicted_points_added_total_ppa,third_down,double precision,YES
+player_season_predicted_points_added_total_ppa,second_down,double precision,YES
+player_season_predicted_points_added_total_ppa,first_down,double precision,YES
+player_season_predicted_points_added_total_ppa,rush,double precision,YES
+player_season_predicted_points_added_total_ppa,pass,double precision,YES
+player_season_predicted_points_added_total_ppa,all,double precision,NO
+player_season_predicted_points_added_total_ppa,parent_row_id,bigint,NO
+player_season_success_rate,cfbd_id,bigint,NO
+player_season_success_rate,season,integer,NO
+player_season_success_rate,id,text,NO
+player_season_success_rate,name,text,NO
+player_season_success_rate,position,text,NO
+player_season_success_rate,team,text,NO
+player_season_success_rate,conference,text,NO
+player_season_success_rate,passing_ref_id,bigint,NO
+player_season_success_rate,rushing_ref_id,bigint,NO
+player_source_availability,cfbd_id,bigint,NO
+player_source_availability,status,text,NO
+player_source_availability,reason,text,YES
+player_source_availability,assembled_at,timestamp with time zone,NO
+player_source_availability,source_updated_at,timestamp with time zone,YES
+player_stat,cfbd_id,bigint,NO
+player_stat,season,integer,NO
+player_stat,player_id,text,NO
+player_stat,player,text,NO
+player_stat,position,text,NO
+player_stat,team,text,NO
+player_stat,conference,text,NO
+player_stat,category,text,NO
+player_stat,stat_type,text,NO
+player_stat,stat,text,NO
+player_stats_by_quarter,cfbd_id,bigint,NO
+player_stats_by_quarter,total,double precision,NO
+player_stats_by_quarter,quarter1,double precision,YES
+player_stats_by_quarter,quarter2,double precision,YES
+player_stats_by_quarter,quarter3,double precision,YES
+player_stats_by_quarter,quarter4,double precision,YES
+player_stats_by_quarter,rushing,double precision,NO
+player_stats_by_quarter,passing,double precision,NO
+player_success_rate_split,cfbd_id,bigint,NO
+player_success_rate_split,plays,integer,NO
+player_success_rate_split,successes,integer,NO
+player_success_rate_split,success_rate,double precision,YES
+player_transfer,cfbd_id,bigint,NO
+player_transfer,season,integer,NO
+player_transfer,first_name,text,NO
+player_transfer,last_name,text,NO
+player_transfer,position,text,NO
+player_transfer,origin,text,NO
+player_transfer,destination,text,YES
+player_transfer,transfer_date,timestamp with time zone,YES
+player_transfer,rating,double precision,YES
+player_transfer,stars,integer,YES
+player_transfer,eligibility,text,YES
+player_usage,cfbd_id,bigint,NO
+player_usage,season,integer,NO
+player_usage,id,text,NO
+player_usage,name,text,NO
+player_usage,position,text,NO
+player_usage,team,text,NO
+player_usage,conference,text,NO
+player_usage_usage,cfbd_id,bigint,NO
+player_usage_usage,passing_downs,double precision,YES
+player_usage_usage,standard_downs,double precision,YES
+player_usage_usage,third_down,double precision,YES
+player_usage_usage,second_down,double precision,YES
+player_usage_usage,first_down,double precision,YES
+player_usage_usage,rush,double precision,YES
+player_usage_usage,pass,double precision,YES
+player_usage_usage,overall,double precision,YES
+player_usage_usage,parent_row_id,bigint,NO
+player_weighted_epa,cfbd_id,bigint,NO
+player_weighted_epa,year,integer,NO
+player_weighted_epa,athlete_id,text,NO
+player_weighted_epa,athlete_name,text,NO
+player_weighted_epa,position,text,NO
+player_weighted_epa,team,text,NO
+player_weighted_epa,conference,text,NO
+player_weighted_epa,wepa,double precision,NO
+player_weighted_epa,plays,integer,NO
+playoff_advancement,cfbd_id,bigint,NO
+playoff_advancement,matchup_id,integer,NO
+playoff_advancement,bracket_slot,text,NO
+playoff_advancement,position,integer,NO
+playoff_linked_game,cfbd_id,bigint,NO
+playoff_linked_game,id,integer,NO
+playoff_linked_game,start_date,timestamp with time zone,NO
+playoff_linked_game,completed,boolean,NO
+playoff_linked_game,home_team_ref_id,bigint,NO
+playoff_linked_game,home_points,integer,YES
+playoff_linked_game,away_team_ref_id,bigint,NO
+playoff_linked_game,away_points,integer,YES
+playoff_linked_game,venue_id,integer,YES
+playoff_linked_game,venue,text,YES
+playoff_matchup,cfbd_id,bigint,NO
+playoff_matchup,id,integer,NO
+playoff_matchup,bracket_slot,text,NO
+playoff_matchup,round,text,NO
+playoff_matchup,round_name,text,NO
+playoff_matchup,round_order,integer,NO
+playoff_matchup,matchup_order,integer,NO
+playoff_matchup,start_date,timestamp with time zone,YES
+playoff_matchup,bowl_name,text,YES
+playoff_matchup,game_ref_id,bigint,YES
+playoff_matchup,advances_to_ref_id,bigint,YES
+playoff_matchup_slot,cfbd_id,bigint,NO
+playoff_matchup_slot,position,integer,NO
+playoff_matchup_slot,seed,integer,YES
+playoff_matchup_slot,participant_ref_id,bigint,YES
+playoff_matchup_slot,source_ref_id,bigint,YES
+playoff_matchup_slot_source,cfbd_id,bigint,NO
+playoff_matchup_slot_source,matchup_id,integer,NO
+playoff_matchup_slot_source,bracket_slot,text,NO
+playoff_matchup_slot_source,outcome,text,NO
+playoff_participant,cfbd_id,bigint,NO
+playoff_participant,team_ref_id,bigint,NO
+playoff_participant,committee_rank,integer,YES
+playoff_participant,seed,integer,NO
+playoff_participant,bid_type,text,NO
+playoff_participant,qualification_reason,text,YES
+playoff_participant,conference_champion,boolean,NO
+playoff_participant,qualifying_conference,text,YES
+playoff_participant,first_round_bye,boolean,NO
+playoff_participant,outcome,text,NO
+playoff_participant,eliminated_round,text,YES
+playoff_round_record,cfbd_id,bigint,NO
+playoff_round_record,code,text,NO
+playoff_round_record,name,text,NO
+playoff_round_record,order,integer,NO
+playoff_team,cfbd_id,bigint,NO
+playoff_team,id,integer,NO
+playoff_team,school,text,NO
+playoff_team,conference,text,YES
+poll,cfbd_id,bigint,NO
+poll,poll,text,NO
+poll,is_final,boolean,YES
+poll_rank,cfbd_id,bigint,NO
+poll_rank,rank,integer,YES
+poll_rank,team_id,integer,NO
+poll_rank,school,text,NO
+poll_rank,conference,text,YES
+poll_rank,first_place_votes,integer,YES
+poll_rank,points,integer,YES
+poll_week,cfbd_id,bigint,NO
+poll_week,season,integer,NO
+poll_week,season_type,text,NO
+poll_week,week,integer,NO
+predicted_points_value,cfbd_id,bigint,NO
+predicted_points_value,yard_line,integer,NO
+predicted_points_value,predicted_points,double precision,NO
+pregame_win_probability,cfbd_id,bigint,NO
+pregame_win_probability,season,integer,NO
+pregame_win_probability,season_type,text,NO
+pregame_win_probability,week,integer,NO
+pregame_win_probability,game_id,integer,NO
+pregame_win_probability,home_team,text,NO
+pregame_win_probability,away_team,text,NO
+pregame_win_probability,spread,double precision,NO
+pregame_win_probability,home_win_probability,double precision,NO
+preview_adjusted_team_metrics,cfbd_id,bigint,NO
+preview_adjusted_team_metrics,season,integer,NO
+preview_adjusted_team_metrics,is_previous_season,boolean,NO
+preview_adjusted_team_metrics,metrics_ref_id,bigint,NO
+preview_broadcast,cfbd_id,bigint,NO
+preview_broadcast,media_type,text,NO
+preview_broadcast,outlet,text,NO
+preview_key_player,cfbd_id,bigint,NO
+preview_key_player,athlete_id,text,NO
+preview_key_player,name,text,YES
+preview_key_player,position,text,YES
+preview_key_player,usage,double precision,YES
+preview_key_player,average_ppa,double precision,YES
+preview_key_player,total_ppa,double precision,YES
+preview_key_players,cfbd_id,bigint,NO
+preview_key_players,season,integer,NO
+preview_key_players,ppa_ref_id,bigint,NO
+preview_key_players,usage_ref_id,bigint,NO
+preview_key_players,passing_ref_id,bigint,NO
+preview_key_players,rushing_ref_id,bigint,NO
+preview_key_players,receiving_ref_id,bigint,NO
+preview_kicker_paar,cfbd_id,bigint,NO
+preview_kicker_paar,team,text,NO
+preview_kicker_paar,year,integer,NO
+preview_kicker_paar,athlete_id,text,NO
+preview_kicker_paar,athlete_name,text,NO
+preview_kicker_paar,conference,text,NO
+preview_kicker_paar,paar,double precision,NO
+preview_kicker_paar,attempts,integer,YES
+preview_player_wepa,cfbd_id,bigint,NO
+preview_player_wepa,team,text,NO
+preview_player_wepa,year,integer,NO
+preview_player_wepa,athlete_id,text,NO
+preview_player_wepa,athlete_name,text,NO
+preview_player_wepa,position,text,NO
+preview_player_wepa,conference,text,NO
+preview_player_wepa,wepa,double precision,NO
+preview_player_wepa,plays,integer,YES
+preview_section_preview_adjusted_team_metrics,cfbd_id,bigint,NO
+preview_section_preview_adjusted_team_metrics,status,text,NO
+preview_section_preview_adjusted_team_metrics,reason,text,YES
+preview_section_preview_adjusted_team_metrics,assembled_at,timestamp with time zone,NO
+preview_section_preview_adjusted_team_metrics,source_updated_at,timestamp with time zone,YES
+preview_section_preview_adjusted_team_metrics,data_ref_id,bigint,YES
+preview_section_preview_broadcast_array,cfbd_id,bigint,NO
+preview_section_preview_broadcast_array,status,text,NO
+preview_section_preview_broadcast_array,reason,text,YES
+preview_section_preview_broadcast_array,assembled_at,timestamp with time zone,NO
+preview_section_preview_broadcast_array,source_updated_at,timestamp with time zone,YES
+preview_section_preview_key_player_array,cfbd_id,bigint,NO
+preview_section_preview_key_player_array,status,text,NO
+preview_section_preview_key_player_array,reason,text,YES
+preview_section_preview_key_player_array,assembled_at,timestamp with time zone,NO
+preview_section_preview_key_player_array,source_updated_at,timestamp with time zone,YES
+preview_section_preview_kicker_paar_array,cfbd_id,bigint,NO
+preview_section_preview_kicker_paar_array,status,text,NO
+preview_section_preview_kicker_paar_array,reason,text,YES
+preview_section_preview_kicker_paar_array,assembled_at,timestamp with time zone,NO
+preview_section_preview_kicker_paar_array,source_updated_at,timestamp with time zone,YES
+preview_section_preview_player_wepa_array,cfbd_id,bigint,NO
+preview_section_preview_player_wepa_array,status,text,NO
+preview_section_preview_player_wepa_array,reason,text,YES
+preview_section_preview_player_wepa_array,assembled_at,timestamp with time zone,NO
+preview_section_preview_player_wepa_array,source_updated_at,timestamp with time zone,YES
+preview_section_preview_team_statistics,cfbd_id,bigint,NO
+preview_section_preview_team_statistics,status,text,NO
+preview_section_preview_team_statistics,reason,text,YES
+preview_section_preview_team_statistics,assembled_at,timestamp with time zone,NO
+preview_section_preview_team_statistics,source_updated_at,timestamp with time zone,YES
+preview_section_preview_team_statistics,data_ref_id,bigint,YES
+preview_section_recent_result_array,cfbd_id,bigint,NO
+preview_section_recent_result_array,status,text,NO
+preview_section_recent_result_array,reason,text,YES
+preview_section_recent_result_array,assembled_at,timestamp with time zone,NO
+preview_section_recent_result_array,source_updated_at,timestamp with time zone,YES
+preview_section_selected_odds,cfbd_id,bigint,NO
+preview_section_selected_odds,status,text,NO
+preview_section_selected_odds,reason,text,YES
+preview_section_selected_odds,assembled_at,timestamp with time zone,NO
+preview_section_selected_odds,source_updated_at,timestamp with time zone,YES
+preview_section_selected_odds,data_ref_id,bigint,YES
+preview_section_series_history,cfbd_id,bigint,NO
+preview_section_series_history,status,text,NO
+preview_section_series_history,reason,text,YES
+preview_section_series_history,assembled_at,timestamp with time zone,NO
+preview_section_series_history,source_updated_at,timestamp with time zone,YES
+preview_section_series_history,data_ref_id,bigint,YES
+preview_section_team_season_overview_at_ratings,cfbd_id,bigint,NO
+preview_section_team_season_overview_at_ratings,status,text,NO
+preview_section_team_season_overview_at_ratings,reason,text,YES
+preview_section_team_season_overview_at_ratings,assembled_at,timestamp with time zone,NO
+preview_section_team_season_overview_at_ratings,source_updated_at,timestamp with time zone,YES
+preview_section_team_season_overview_at_ratings_data,cfbd_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data,srs_ref_id,bigint,YES
+preview_section_team_season_overview_at_ratings_data,elo,double precision,YES
+preview_section_team_season_overview_at_ratings_data,parent_row_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_core,cfbd_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_core,defense_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_core,offense_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_core,overall_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_core,parent_row_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_fpi,cfbd_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_fpi,special_teams_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_fpi,defense_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_fpi,offense_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_fpi,overall_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_fpi,parent_row_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_sp,cfbd_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_sp,special_teams_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_sp,defense_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_sp,offense_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_sp,overall_ref_id,bigint,NO
+preview_section_team_season_overview_at_ratings_data_sp,parent_row_id,bigint,NO
+preview_section_team_season_overview_at_record,cfbd_id,bigint,NO
+preview_section_team_season_overview_at_record,status,text,NO
+preview_section_team_season_overview_at_record,reason,text,YES
+preview_section_team_season_overview_at_record,assembled_at,timestamp with time zone,NO
+preview_section_team_season_overview_at_record,source_updated_at,timestamp with time zone,YES
+preview_section_team_season_overview_at_record_data,cfbd_id,bigint,NO
+preview_section_team_season_overview_at_record_data,ties,integer,NO
+preview_section_team_season_overview_at_record_data,losses,integer,NO
+preview_section_team_season_overview_at_record_data,wins,integer,NO
+preview_section_team_season_overview_at_record_data,games,integer,NO
+preview_section_team_season_overview_at_record_data,parent_row_id,bigint,NO
+preview_team_identity,cfbd_id,bigint,NO
+preview_team_identity,id,integer,NO
+preview_team_identity,name,text,NO
+preview_team_identity,conference,text,YES
+preview_team_identity,conference_abbreviation,text,YES
+preview_team_identity,classification,text,YES
+preview_team_identity,points,integer,YES
+preview_team_statistics,cfbd_id,bigint,NO
+preview_team_statistics,stat_rankings_ref_id,bigint,YES
+preview_team_statistics,season,integer,NO
+preview_team_statistics,is_previous_season,boolean,NO
+preview_team_statistics,advanced_ref_id,bigint,NO
+preview_team_statistics,passing_ref_id,bigint,YES
+preview_team_statistics,rushing_ref_id,bigint,YES
+preview_venue,cfbd_id,bigint,NO
+preview_venue,id,integer,NO
+preview_venue,name,text,YES
+preview_venue,city,text,YES
+preview_venue,state,text,YES
+provider,provider_id,integer,NO
+provider,name,text,NO
+punting_play,cfbd_id,bigint,NO
+punting_play,game_id,integer,NO
+punting_play,play_id,text,NO
+punting_play,drive_id,text,YES
+punting_play,season,integer,NO
+punting_play,week,integer,NO
+punting_play,season_type,text,NO
+punting_play,punting_team_id,integer,NO
+punting_play,punting_team,text,NO
+punting_play,punting_conference,text,YES
+punting_play,receiving_team_id,integer,NO
+punting_play,receiving_team,text,NO
+punting_play,receiving_conference,text,YES
+punting_play,period,integer,NO
+punting_play,clock_ref_id,bigint,NO
+punting_play,down,integer,NO
+punting_play,distance,integer,YES
+punting_play,play_type,text,NO
+punting_play,play_text,text,YES
+punting_play,punter_id,text,YES
+punting_play,punter,text,YES
+punting_play,receiver_id,text,YES
+punting_play,receiver,text,YES
+punting_play,returner_id,text,YES
+punting_play,returner,text,YES
+punting_play,blocker_id,text,YES
+punting_play,blocker,text,YES
+punting_play,counts_as_punt,boolean,YES
+punting_play,counts_as_return,boolean,YES
+punting_play,start_yards_to_goal,integer,YES
+punting_play,punt_yards,integer,YES
+punting_play,return_yards,integer,YES
+punting_play,returner_yards,integer,YES
+punting_play,net_punt_yards,integer,YES
+punting_play,kick_end_yardline,integer,YES
+punting_play,end_yardline,integer,YES
+punting_play,is_touchback,boolean,YES
+punting_play,is_fair_catch,boolean,YES
+punting_play,is_out_of_bounds,boolean,YES
+punting_play,is_downed,boolean,YES
+punting_play,is_blocked,boolean,YES
+punting_play,is_muffed,boolean,YES
+punting_play,is_return_touchdown,boolean,YES
+punting_play,is_receiving_team_turnover,boolean,YES
+punting_play,has_penalty,boolean,YES
+punting_play,parse_status,text,NO
+punting_play_clock,cfbd_id,bigint,NO
+punting_play_clock,minutes,integer,NO
+punting_play_clock,seconds,integer,NO
+recent_result,cfbd_id,bigint,NO
+recent_result,game_id,integer,NO
+recent_result,season,integer,NO
+recent_result,start_date,timestamp with time zone,NO
+recent_result,home_away,text,NO
+recent_result,neutral_site,boolean,NO
+recent_result,venue_ref_id,bigint,YES
+recent_result,team_points,integer,YES
+recent_result,opponent_points,integer,YES
+recent_result,result,text,NO
+recent_result_opponent,cfbd_id,bigint,NO
+recent_result_opponent,name,text,NO
+recent_result_opponent,id,double precision,NO
+recent_result_opponent,parent_row_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,cfbd_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,ppa_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,success_rate_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,explosiveness_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,standard_downs_success_rate_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,passing_downs_success_rate_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,passing_plays_ppa_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,rushing_plays_ppa_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,passing_plays_explosiveness_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,rushing_plays_explosiveness_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,line_yards_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,second_level_yards_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,open_field_yards_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,stuff_rate_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,power_success_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,havoc_total_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,havoc_front_seven_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,havoc_db_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,points_per_opportunity_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,field_position_average_start_ref_id,bigint,NO
+record_stat_metric_key_team_stat_rank_or_null,field_position_average_predicted_points_ref_id,bigint,NO
+recruit,cfbd_id,bigint,NO
+recruit,id,text,NO
+recruit,athlete_id,text,YES
+recruit,recruit_type,text,NO
+recruit,year,integer,NO
+recruit,ranking,integer,YES
+recruit,name,text,NO
+recruit,school,text,YES
+recruit,committed_to,text,YES
+recruit,position,text,YES
+recruit,height,double precision,YES
+recruit,weight,integer,YES
+recruit,stars,integer,YES
+recruit,rating,double precision,YES
+recruit,city,text,YES
+recruit,state_province,text,YES
+recruit,country,text,YES
+recruit_hometown_info,cfbd_id,bigint,NO
+recruit_hometown_info,fips_code,text,YES
+recruit_hometown_info,longitude,double precision,YES
+recruit_hometown_info,latitude,double precision,YES
+recruit_hometown_info,parent_row_id,bigint,NO
+returning_production,cfbd_id,bigint,NO
+returning_production,season,integer,NO
+returning_production,team,text,NO
+returning_production,conference,text,NO
+returning_production,total_ppa,double precision,NO
+returning_production,total_passing_ppa,double precision,NO
+returning_production,total_receiving_ppa,double precision,NO
+returning_production,total_rushing_ppa,double precision,NO
+returning_production,percent_ppa,double precision,NO
+returning_production,percent_passing_ppa,double precision,NO
+returning_production,percent_receiving_ppa,double precision,NO
+returning_production,percent_rushing_ppa,double precision,NO
+returning_production,usage,double precision,NO
+returning_production,passing_usage,double precision,NO
+returning_production,receiving_usage,double precision,NO
+returning_production,rushing_usage,double precision,NO
+roster_player,cfbd_id,bigint,NO
+roster_player,id,text,NO
+roster_player,first_name,text,NO
+roster_player,last_name,text,NO
+roster_player,team,text,NO
+roster_player,height,double precision,YES
+roster_player,weight,integer,YES
+roster_player,jersey,integer,YES
+roster_player,year,integer,NO
+roster_player,position,text,YES
+roster_player,home_city,text,YES
+roster_player,home_state,text,YES
+roster_player,home_country,text,YES
+roster_player,home_latitude,double precision,YES
+roster_player,home_longitude,double precision,YES
+roster_player,home_county_fips,text,YES
+roster_player_recruit_ids,cfbd_id,bigint,NO
+roster_player_recruit_ids,position,integer,NO
+roster_player_recruit_ids,value,text,NO
+roster_player_recruit_ids,parent_row_id,bigint,NO
+roster_player_recruit_ids,collection_position,integer,NO
+rushing_direction_production,cfbd_id,bigint,NO
+rushing_direction_production,carries,integer,NO
+rushing_direction_production,yards,integer,NO
+rushing_direction_production,yards_per_carry,double precision,NO
+rushing_direction_production,success_rate,double precision,NO
+rushing_direction_production,ppa,double precision,NO
+rushing_direction_production,total_ppa,double precision,NO
+rushing_direction_production,line_yards,double precision,NO
+rushing_direction_production,line_yards_total,double precision,NO
+rushing_direction_production,second_level_yards,double precision,NO
+rushing_direction_production,second_level_yards_total,double precision,NO
+rushing_direction_production,open_field_yards,double precision,NO
+rushing_direction_production,open_field_yards_total,double precision,NO
+rushing_direction_production,stuff_rate,double precision,NO
+rushing_direction_production,power_success,double precision,NO
+rushing_direction_production,explosiveness,double precision,NO
+rushing_play,cfbd_id,bigint,NO
+rushing_play,game_id,integer,NO
+rushing_play,play_id,text,NO
+rushing_play,drive_id,text,NO
+rushing_play,season,integer,NO
+rushing_play,week,integer,NO
+rushing_play,season_type,text,NO
+rushing_play,offense_id,integer,NO
+rushing_play,offense,text,NO
+rushing_play,offense_conference,text,YES
+rushing_play,defense_id,integer,NO
+rushing_play,defense,text,NO
+rushing_play,defense_conference,text,YES
+rushing_play,period,integer,NO
+rushing_play,clock_ref_id,bigint,NO
+rushing_play,down,integer,NO
+rushing_play,distance,integer,NO
+rushing_play,play_text,text,YES
+rushing_play,start_yardline,integer,NO
+rushing_play,start_yards_to_goal,integer,YES
+rushing_play,rusher_id,text,YES
+rushing_play,rusher,text,YES
+rushing_play,rush_direction,text,YES
+rushing_play,rushing_yards,integer,YES
+rushing_play,rusher_yards,integer,YES
+rushing_play,is_rushing_touchdown,boolean,YES
+rushing_play,is_sack,boolean,NO
+rushing_play,is_kneel,boolean,NO
+rushing_play,is_team_rush,boolean,NO
+rushing_play,attribution_status,text,NO
+rushing_play,direction_analysis_eligible,boolean,NO
+rushing_play,parse_status,text,NO
+rushing_play,ppa,double precision,YES
+rushing_play,success,boolean,YES
+rushing_play_clock,cfbd_id,bigint,NO
+rushing_play_clock,minutes,integer,NO
+rushing_play_clock,seconds,integer,NO
+schedule_game,cfbd_id,bigint,NO
+schedule_game,id,integer,NO
+schedule_game,season,integer,NO
+schedule_game,week,integer,NO
+schedule_game,season_type,text,NO
+schedule_game,start_date,timestamp with time zone,YES
+schedule_game,start_time_tbd,boolean,YES
+schedule_game,status,text,NO
+schedule_game,status_checked_at,timestamp with time zone,NO
+schedule_game,neutral_site,boolean,NO
+schedule_game,conference_game,boolean,YES
+schedule_game,venue_ref_id,bigint,YES
+schedule_game,home_team_ref_id,bigint,NO
+schedule_game,away_team_ref_id,bigint,NO
+schedule_game,playoff_ref_id,bigint,YES
+schedule_game,broadcasts_ref_id,bigint,NO
+schedule_game,odds_ref_id,bigint,NO
+schedule_game,watchability_score,double precision,YES
+schedule_window,cfbd_id,bigint,NO
+schedule_window,year,integer,NO
+schedule_window,season_type,text,NO
+schedule_window,week,integer,NO
+schedule_window,start_date,timestamp with time zone,NO
+schedule_window,end_date,timestamp with time zone,NO
+scoreboard_game,cfbd_id,bigint,NO
+scoreboard_game,id,integer,NO
+scoreboard_game,start_date,timestamp with time zone,NO
+scoreboard_game,start_time_tbd,boolean,NO
+scoreboard_game,tv,text,YES
+scoreboard_game,neutral_site,boolean,NO
+scoreboard_game,conference_game,boolean,NO
+scoreboard_game,status,text,NO
+scoreboard_game,period,integer,YES
+scoreboard_game,clock,text,YES
+scoreboard_game,situation,text,YES
+scoreboard_game,possession,text,YES
+scoreboard_game,last_play,text,YES
+scoreboard_game_away_team,cfbd_id,bigint,NO
+scoreboard_game_away_team,win_probability,double precision,YES
+scoreboard_game_away_team,points,integer,YES
+scoreboard_game_away_team,classification,text,YES
+scoreboard_game_away_team,conference,text,YES
+scoreboard_game_away_team,name,text,NO
+scoreboard_game_away_team,id,integer,NO
+scoreboard_game_away_team,parent_row_id,bigint,NO
+scoreboard_game_away_team_line_scores,cfbd_id,bigint,NO
+scoreboard_game_away_team_line_scores,position,integer,NO
+scoreboard_game_away_team_line_scores,value,integer,NO
+scoreboard_game_away_team_line_scores,parent_row_id,bigint,NO
+scoreboard_game_away_team_line_scores,collection_position,integer,NO
+scoreboard_game_betting,cfbd_id,bigint,NO
+scoreboard_game_betting,away_moneyline,double precision,YES
+scoreboard_game_betting,home_moneyline,double precision,YES
+scoreboard_game_betting,over_under,double precision,YES
+scoreboard_game_betting,spread,double precision,YES
+scoreboard_game_betting,parent_row_id,bigint,NO
+scoreboard_game_home_team,cfbd_id,bigint,NO
+scoreboard_game_home_team,win_probability,double precision,YES
+scoreboard_game_home_team,points,integer,YES
+scoreboard_game_home_team,classification,text,YES
+scoreboard_game_home_team,conference,text,YES
+scoreboard_game_home_team,name,text,NO
+scoreboard_game_home_team,id,integer,NO
+scoreboard_game_home_team,parent_row_id,bigint,NO
+scoreboard_game_home_team_line_scores,cfbd_id,bigint,NO
+scoreboard_game_home_team_line_scores,position,integer,NO
+scoreboard_game_home_team_line_scores,value,integer,NO
+scoreboard_game_home_team_line_scores,parent_row_id,bigint,NO
+scoreboard_game_home_team_line_scores,collection_position,integer,NO
+scoreboard_game_venue,cfbd_id,bigint,NO
+scoreboard_game_venue,state,text,YES
+scoreboard_game_venue,city,text,YES
+scoreboard_game_venue,name,text,YES
+scoreboard_game_venue,parent_row_id,bigint,NO
+scoreboard_game_weather,cfbd_id,bigint,NO
+scoreboard_game_weather,wind_direction,double precision,YES
+scoreboard_game_weather,wind_speed,double precision,YES
+scoreboard_game_weather,description,text,YES
+scoreboard_game_weather,temperature,double precision,YES
+scoreboard_game_weather,parent_row_id,bigint,NO
+selected_odds,cfbd_id,bigint,NO
+selected_odds,provider_id,integer,NO
+selected_odds,provider,text,NO
+selected_odds,spread,double precision,YES
+selected_odds,over_under,double precision,YES
+selected_odds,home_moneyline,double precision,YES
+selected_odds,away_moneyline,double precision,YES
+series_history,cfbd_id,bigint,NO
+series_history,home_team_id,integer,NO
+series_history,away_team_id,integer,NO
+series_history,meetings,integer,NO
+series_history,known_results,integer,NO
+series_history,unknown_results,integer,NO
+series_history,home_wins,integer,NO
+series_history,away_wins,integer,NO
+series_history,ties,integer,NO
+series_history,first_season,integer,YES
+series_history,last_season,integer,YES
+series_history,latest_meeting_ref_id,bigint,YES
+series_history_streak,cfbd_id,bigint,NO
+series_history_streak,wins,double precision,NO
+series_history_streak,team_id,double precision,NO
+series_history_streak,parent_row_id,bigint,NO
+series_meeting,cfbd_id,bigint,NO
+series_meeting,game_id,integer,NO
+series_meeting,season,integer,NO
+series_meeting,start_date,timestamp with time zone,NO
+series_meeting,home_team_id,integer,NO
+series_meeting,home_team,text,NO
+series_meeting,away_team_id,integer,NO
+series_meeting,away_team,text,NO
+series_meeting,neutral_site,boolean,NO
+series_meeting,venue_ref_id,bigint,YES
+series_meeting,home_points,integer,YES
+series_meeting,away_points,integer,YES
+series_meeting,winner_team_id,integer,YES
+series_meeting,result,text,NO
+stats_by_quarter,cfbd_id,bigint,NO
+stats_by_quarter,total,double precision,NO
+stats_by_quarter,quarter1,double precision,YES
+stats_by_quarter,quarter2,double precision,YES
+stats_by_quarter,quarter3,double precision,YES
+stats_by_quarter,quarter4,double precision,YES
+team,cfbd_id,bigint,NO
+team,id,integer,NO
+team,school,text,NO
+team,mascot,text,YES
+team,abbreviation,text,YES
+team,conference,text,YES
+team,division,text,YES
+team,classification,text,YES
+team,color,text,YES
+team,alternate_color,text,YES
+team,twitter,text,YES
+team,location_ref_id,bigint,YES
+team_alternate_names,cfbd_id,bigint,NO
+team_alternate_names,position,integer,NO
+team_alternate_names,value,text,NO
+team_alternate_names,parent_row_id,bigint,NO
+team_alternate_names,collection_position,integer,NO
+team_ats,cfbd_id,bigint,NO
+team_ats,year,integer,NO
+team_ats,team_id,integer,NO
+team_ats,team,text,NO
+team_ats,conference,text,YES
+team_ats,games,integer,NO
+team_ats,ats_wins,integer,NO
+team_ats,ats_losses,integer,NO
+team_ats,ats_pushes,integer,NO
+team_ats,avg_cover_margin,double precision,YES
+team_conference_affiliation,cfbd_id,bigint,NO
+team_conference_affiliation,team_id,integer,NO
+team_conference_affiliation,team,text,NO
+team_conference_affiliation,conference_id,integer,NO
+team_conference_affiliation,conference,text,NO
+team_conference_affiliation,conference_abbreviation,text,YES
+team_conference_affiliation,classification,text,YES
+team_conference_affiliation,conference_division,text,YES
+team_conference_affiliation,start_year,integer,NO
+team_conference_affiliation,end_year,integer,YES
+team_conference_change,cfbd_id,bigint,NO
+team_conference_change,team_id,integer,NO
+team_conference_change,team,text,NO
+team_conference_change,from_conference_id,integer,NO
+team_conference_change,from_conference,text,NO
+team_conference_change,from_conference_abbreviation,text,YES
+team_conference_change,from_classification,text,YES
+team_conference_change,to_conference_id,integer,NO
+team_conference_change,to_conference,text,NO
+team_conference_change,to_conference_abbreviation,text,YES
+team_conference_change,to_classification,text,YES
+team_conference_change,effective_year,integer,NO
+team_core_rating,cfbd_id,bigint,NO
+team_core_rating,year,integer,NO
+team_core_rating,through_season_type,text,NO
+team_core_rating,through_week,integer,NO
+team_core_rating,team,text,NO
+team_core_rating,conference,text,YES
+team_core_rating,overall,double precision,NO
+team_core_rating,offense,double precision,NO
+team_core_rating,defense,double precision,NO
+team_core_rating,offense_plays,integer,NO
+team_core_rating,defense_plays,integer,NO
+team_core_rating,model_version,text,NO
+team_elo,cfbd_id,bigint,NO
+team_elo,year,integer,NO
+team_elo,team,text,NO
+team_elo,conference,text,NO
+team_elo,elo,integer,YES
+team_explosiveness,cfbd_id,bigint,NO
+team_explosiveness,team,text,NO
+team_explosiveness,overall_ref_id,bigint,NO
+team_field_position,cfbd_id,bigint,NO
+team_field_position,team,text,NO
+team_field_position,average_start,double precision,NO
+team_field_position,average_starting_predicted_points,double precision,NO
+team_fpi,cfbd_id,bigint,NO
+team_fpi,year,integer,NO
+team_fpi,team,text,NO
+team_fpi,conference,text,YES
+team_fpi,fpi,double precision,YES
+team_fpi_efficiencies,cfbd_id,bigint,NO
+team_fpi_efficiencies,special_teams,double precision,YES
+team_fpi_efficiencies,defense,double precision,YES
+team_fpi_efficiencies,offense,double precision,YES
+team_fpi_efficiencies,overall,double precision,YES
+team_fpi_efficiencies,parent_row_id,bigint,NO
+team_fpi_resume_ranks,cfbd_id,bigint,NO
+team_fpi_resume_ranks,game_control,integer,YES
+team_fpi_resume_ranks,remaining_strength_of_schedule,integer,YES
+team_fpi_resume_ranks,strength_of_schedule,integer,YES
+team_fpi_resume_ranks,average_win_probability,integer,YES
+team_fpi_resume_ranks,fpi,integer,YES
+team_fpi_resume_ranks,strength_of_record,integer,YES
+team_fpi_resume_ranks,parent_row_id,bigint,NO
+team_game_predicted_points_added,cfbd_id,bigint,NO
+team_game_predicted_points_added,game_id,integer,NO
+team_game_predicted_points_added,season,integer,NO
+team_game_predicted_points_added,week,integer,NO
+team_game_predicted_points_added,season_type,text,NO
+team_game_predicted_points_added,team,text,NO
+team_game_predicted_points_added,conference,text,NO
+team_game_predicted_points_added,opponent,text,NO
+team_game_predicted_points_added_defense,cfbd_id,bigint,NO
+team_game_predicted_points_added_defense,third_down,double precision,NO
+team_game_predicted_points_added_defense,second_down,double precision,NO
+team_game_predicted_points_added_defense,first_down,double precision,NO
+team_game_predicted_points_added_defense,rushing,double precision,NO
+team_game_predicted_points_added_defense,passing,double precision,NO
+team_game_predicted_points_added_defense,overall,double precision,NO
+team_game_predicted_points_added_defense,parent_row_id,bigint,NO
+team_game_predicted_points_added_offense,cfbd_id,bigint,NO
+team_game_predicted_points_added_offense,third_down,double precision,NO
+team_game_predicted_points_added_offense,second_down,double precision,NO
+team_game_predicted_points_added_offense,first_down,double precision,NO
+team_game_predicted_points_added_offense,rushing,double precision,NO
+team_game_predicted_points_added_offense,passing,double precision,NO
+team_game_predicted_points_added_offense,overall,double precision,NO
+team_game_predicted_points_added_offense,parent_row_id,bigint,NO
+team_havoc,cfbd_id,bigint,NO
+team_havoc,team,text,NO
+team_havoc,total,double precision,NO
+team_havoc,front_seven,double precision,NO
+team_havoc,db,double precision,NO
+team_logos,cfbd_id,bigint,NO
+team_logos,position,integer,NO
+team_logos,value,text,NO
+team_logos,parent_row_id,bigint,NO
+team_logos,collection_position,integer,NO
+team_passing_game,cfbd_id,bigint,NO
+team_passing_game,game_id,integer,NO
+team_passing_game,season,integer,NO
+team_passing_game,week,integer,NO
+team_passing_game,season_type,text,NO
+team_passing_game,team,text,NO
+team_passing_game,conference,text,YES
+team_passing_game,opponent,text,NO
+team_passing_game,offense_ref_id,bigint,NO
+team_passing_game,defense_ref_id,bigint,NO
+team_passing_season,cfbd_id,bigint,NO
+team_passing_season,season,integer,NO
+team_passing_season,team,text,NO
+team_passing_season,conference,text,YES
+team_passing_season,offense_ref_id,bigint,NO
+team_passing_season,defense_ref_id,bigint,NO
+team_ppa,cfbd_id,bigint,NO
+team_ppa,team,text,NO
+team_ppa,plays,integer,NO
+team_ppa,overall_ref_id,bigint,NO
+team_ppa,passing_ref_id,bigint,NO
+team_ppa,rushing_ref_id,bigint,NO
+team_punting_game,cfbd_id,bigint,NO
+team_punting_game,game_id,integer,NO
+team_punting_game,season,integer,NO
+team_punting_game,week,integer,NO
+team_punting_game,season_type,text,NO
+team_punting_game,team,text,NO
+team_punting_game,conference,text,YES
+team_punting_game,opponent,text,NO
+team_punting_game,punting_ref_id,bigint,NO
+team_punting_game,returning_ref_id,bigint,NO
+team_punting_production,cfbd_id,bigint,NO
+team_punting_production,punts,integer,NO
+team_punting_production,punt_yards_available,integer,NO
+team_punting_production,punt_yards,integer,YES
+team_punting_production,yards_per_punt,double precision,YES
+team_punting_production,longest_punt,integer,YES
+team_punting_production,punts50_plus,integer,NO
+team_punting_production,net_punt_yards_available,integer,NO
+team_punting_production,net_punt_yards,integer,YES
+team_punting_production,net_yards_per_punt,double precision,YES
+team_punting_production,touchbacks,integer,NO
+team_punting_production,fair_catches,integer,NO
+team_punting_production,out_of_bounds,integer,NO
+team_punting_production,downed,integer,NO
+team_punting_production,inside20,integer,NO
+team_punting_production,blocked,integer,NO
+team_punting_production,returns,integer,NO
+team_punting_production,return_yards_available,integer,NO
+team_punting_production,return_yards,integer,YES
+team_punting_production,yards_per_return,double precision,YES
+team_punting_production,longest_return,integer,YES
+team_punting_production,returns20_plus,integer,NO
+team_punting_production,return_touchdowns,integer,NO
+team_punting_production,muffs,integer,NO
+team_punting_production,receiving_team_turnovers,integer,NO
+team_punting_season,cfbd_id,bigint,NO
+team_punting_season,season,integer,NO
+team_punting_season,team,text,NO
+team_punting_season,conference,text,YES
+team_punting_season,punting_ref_id,bigint,NO
+team_punting_season,returning_ref_id,bigint,NO
+team_record,cfbd_id,bigint,NO
+team_record,games,integer,NO
+team_record,wins,integer,NO
+team_record,losses,integer,NO
+team_record,ties,integer,NO
+team_records,cfbd_id,bigint,NO
+team_records,year,integer,NO
+team_records,team_id,integer,NO
+team_records,team,text,NO
+team_records,classification,text,YES
+team_records,conference,text,NO
+team_records,division,text,NO
+team_records,expected_wins,double precision,YES
+team_records,total_ref_id,bigint,NO
+team_records,conference_games_ref_id,bigint,NO
+team_records,home_games_ref_id,bigint,NO
+team_records,away_games_ref_id,bigint,NO
+team_records,neutral_site_games_ref_id,bigint,NO
+team_records,regular_season_ref_id,bigint,NO
+team_records,postseason_ref_id,bigint,NO
+team_recruiting_ranking,cfbd_id,bigint,NO
+team_recruiting_ranking,year,integer,NO
+team_recruiting_ranking,rank,integer,NO
+team_recruiting_ranking,team,text,NO
+team_recruiting_ranking,points,double precision,NO
+team_rushing_game,cfbd_id,bigint,NO
+team_rushing_game,game_id,integer,NO
+team_rushing_game,season,integer,NO
+team_rushing_game,week,integer,NO
+team_rushing_game,season_type,text,NO
+team_rushing_game,team,text,NO
+team_rushing_game,conference,text,YES
+team_rushing_game,opponent,text,NO
+team_rushing_game,offense_ref_id,bigint,NO
+team_rushing_game,defense_ref_id,bigint,NO
+team_rushing_production,cfbd_id,bigint,NO
+team_rushing_production,attempts,integer,NO
+team_rushing_production,rushing_yards_available,integer,NO
+team_rushing_production,total_rushing_yards,integer,YES
+team_rushing_production,yards_per_carry,double precision,YES
+team_rushing_production,individual_attempts,integer,NO
+team_rushing_production,unattributed_attempts,integer,NO
+team_rushing_production,sacks,integer,NO
+team_rushing_production,kneels,integer,NO
+team_rushing_production,team_rushes,integer,NO
+team_rushing_production,multi_carrier_attempts,integer,NO
+team_rushing_production,direction_eligible_attempts,integer,NO
+team_rushing_production,direction_available_attempts,integer,NO
+team_rushing_production,success_rate,double precision,NO
+team_rushing_production,ppa,double precision,NO
+team_rushing_production,total_ppa,double precision,NO
+team_rushing_production,line_yards,double precision,NO
+team_rushing_production,line_yards_total,double precision,NO
+team_rushing_production,second_level_yards,double precision,NO
+team_rushing_production,second_level_yards_total,double precision,NO
+team_rushing_production,open_field_yards,double precision,NO
+team_rushing_production,open_field_yards_total,double precision,NO
+team_rushing_production,stuff_rate,double precision,NO
+team_rushing_production,power_success,double precision,NO
+team_rushing_production,explosiveness,double precision,NO
+team_rushing_production,touchdown_status_available,integer,NO
+team_rushing_production,rushing_touchdowns,integer,NO
+team_rushing_production_directions,cfbd_id,bigint,NO
+team_rushing_production_directions,unknown_ref_id,bigint,NO
+team_rushing_production_directions,right_ref_id,bigint,NO
+team_rushing_production_directions,middle_ref_id,bigint,NO
+team_rushing_production_directions,left_ref_id,bigint,NO
+team_rushing_production_directions,parent_row_id,bigint,NO
+team_rushing_season,cfbd_id,bigint,NO
+team_rushing_season,season,integer,NO
+team_rushing_season,team,text,NO
+team_rushing_season,conference,text,YES
+team_rushing_season,offense_ref_id,bigint,NO
+team_rushing_season,defense_ref_id,bigint,NO
+team_rushing_stats,cfbd_id,bigint,NO
+team_rushing_stats,team,text,NO
+team_rushing_stats,power_success,double precision,NO
+team_rushing_stats,stuff_rate,double precision,NO
+team_rushing_stats,line_yards,double precision,NO
+team_rushing_stats,line_yards_average,double precision,NO
+team_rushing_stats,second_level_yards,double precision,NO
+team_rushing_stats,second_level_yards_average,double precision,NO
+team_rushing_stats,open_field_yards,double precision,NO
+team_rushing_stats,open_field_yards_average,double precision,NO
+team_scoring_opportunities,cfbd_id,bigint,NO
+team_scoring_opportunities,team,text,NO
+team_scoring_opportunities,opportunities,integer,NO
+team_scoring_opportunities,points,integer,NO
+team_scoring_opportunities,points_per_opportunity,double precision,NO
+team_season_advanced_stats,cfbd_id,bigint,NO
+team_season_advanced_stats,season,integer,NO
+team_season_advanced_stats,team,text,NO
+team_season_advanced_stats,conference,text,NO
+team_season_advanced_stats_defense,cfbd_id,bigint,NO
+team_season_advanced_stats_defense,points_per_opportunity,double precision,NO
+team_season_advanced_stats_defense,total_opportunies,integer,NO
+team_season_advanced_stats_defense,open_field_yards_total,integer,NO
+team_season_advanced_stats_defense,open_field_yards,double precision,NO
+team_season_advanced_stats_defense,second_level_yards_total,integer,NO
+team_season_advanced_stats_defense,second_level_yards,double precision,NO
+team_season_advanced_stats_defense,line_yards_total,integer,NO
+team_season_advanced_stats_defense,line_yards,double precision,NO
+team_season_advanced_stats_defense,stuff_rate,double precision,NO
+team_season_advanced_stats_defense,power_success,double precision,YES
+team_season_advanced_stats_defense,power_rush_attempts,double precision,YES
+team_season_advanced_stats_defense,explosiveness,double precision,YES
+team_season_advanced_stats_defense,success_rate,double precision,NO
+team_season_advanced_stats_defense,total_ppa,double precision,NO
+team_season_advanced_stats_defense,ppa,double precision,NO
+team_season_advanced_stats_defense,drives,integer,NO
+team_season_advanced_stats_defense,plays,integer,NO
+team_season_advanced_stats_defense,parent_row_id,bigint,NO
+team_season_advanced_stats_defense_field_position,cfbd_id,bigint,NO
+team_season_advanced_stats_defense_field_position,average_predicted_points,double precision,YES
+team_season_advanced_stats_defense_field_position,average_start,double precision,YES
+team_season_advanced_stats_defense_field_position,parent_row_id,bigint,NO
+team_season_advanced_stats_defense_havoc,cfbd_id,bigint,NO
+team_season_advanced_stats_defense_havoc,db,double precision,YES
+team_season_advanced_stats_defense_havoc,front_seven,double precision,YES
+team_season_advanced_stats_defense_havoc,total,double precision,YES
+team_season_advanced_stats_defense_havoc,parent_row_id,bigint,NO
+team_season_advanced_stats_defense_passing_downs,cfbd_id,bigint,NO
+team_season_advanced_stats_defense_passing_downs,explosiveness,double precision,YES
+team_season_advanced_stats_defense_passing_downs,success_rate,double precision,NO
+team_season_advanced_stats_defense_passing_downs,total_ppa,double precision,NO
+team_season_advanced_stats_defense_passing_downs,ppa,double precision,NO
+team_season_advanced_stats_defense_passing_downs,rate,double precision,NO
+team_season_advanced_stats_defense_passing_downs,parent_row_id,bigint,NO
+team_season_advanced_stats_defense_passing_plays,cfbd_id,bigint,NO
+team_season_advanced_stats_defense_passing_plays,explosiveness,double precision,YES
+team_season_advanced_stats_defense_passing_plays,success_rate,double precision,NO
+team_season_advanced_stats_defense_passing_plays,total_ppa,double precision,NO
+team_season_advanced_stats_defense_passing_plays,ppa,double precision,NO
+team_season_advanced_stats_defense_passing_plays,rate,double precision,NO
+team_season_advanced_stats_defense_passing_plays,parent_row_id,bigint,NO
+team_season_advanced_stats_defense_rushing_plays,cfbd_id,bigint,NO
+team_season_advanced_stats_defense_rushing_plays,explosiveness,double precision,YES
+team_season_advanced_stats_defense_rushing_plays,success_rate,double precision,NO
+team_season_advanced_stats_defense_rushing_plays,total_ppa,double precision,NO
+team_season_advanced_stats_defense_rushing_plays,ppa,double precision,NO
+team_season_advanced_stats_defense_rushing_plays,rate,double precision,NO
+team_season_advanced_stats_defense_rushing_plays,parent_row_id,bigint,NO
+team_season_advanced_stats_defense_standard_downs,cfbd_id,bigint,NO
+team_season_advanced_stats_defense_standard_downs,explosiveness,double precision,YES
+team_season_advanced_stats_defense_standard_downs,success_rate,double precision,NO
+team_season_advanced_stats_defense_standard_downs,ppa,double precision,NO
+team_season_advanced_stats_defense_standard_downs,rate,double precision,NO
+team_season_advanced_stats_defense_standard_downs,parent_row_id,bigint,NO
+team_season_advanced_stats_offense,cfbd_id,bigint,NO
+team_season_advanced_stats_offense,points_per_opportunity,double precision,NO
+team_season_advanced_stats_offense,total_opportunies,integer,NO
+team_season_advanced_stats_offense,open_field_yards_total,integer,NO
+team_season_advanced_stats_offense,open_field_yards,double precision,NO
+team_season_advanced_stats_offense,second_level_yards_total,integer,NO
+team_season_advanced_stats_offense,second_level_yards,double precision,NO
+team_season_advanced_stats_offense,line_yards_total,integer,NO
+team_season_advanced_stats_offense,line_yards,double precision,NO
+team_season_advanced_stats_offense,stuff_rate,double precision,NO
+team_season_advanced_stats_offense,power_success,double precision,YES
+team_season_advanced_stats_offense,power_rush_attempts,double precision,YES
+team_season_advanced_stats_offense,explosiveness,double precision,YES
+team_season_advanced_stats_offense,success_rate,double precision,NO
+team_season_advanced_stats_offense,total_ppa,double precision,NO
+team_season_advanced_stats_offense,ppa,double precision,NO
+team_season_advanced_stats_offense,drives,integer,NO
+team_season_advanced_stats_offense,plays,integer,NO
+team_season_advanced_stats_offense,parent_row_id,bigint,NO
+team_season_advanced_stats_offense_field_position,cfbd_id,bigint,NO
+team_season_advanced_stats_offense_field_position,average_predicted_points,double precision,YES
+team_season_advanced_stats_offense_field_position,average_start,double precision,YES
+team_season_advanced_stats_offense_field_position,parent_row_id,bigint,NO
+team_season_advanced_stats_offense_havoc,cfbd_id,bigint,NO
+team_season_advanced_stats_offense_havoc,db,double precision,YES
+team_season_advanced_stats_offense_havoc,front_seven,double precision,YES
+team_season_advanced_stats_offense_havoc,total,double precision,YES
+team_season_advanced_stats_offense_havoc,parent_row_id,bigint,NO
+team_season_advanced_stats_offense_passing_downs,cfbd_id,bigint,NO
+team_season_advanced_stats_offense_passing_downs,explosiveness,double precision,YES
+team_season_advanced_stats_offense_passing_downs,success_rate,double precision,NO
+team_season_advanced_stats_offense_passing_downs,ppa,double precision,NO
+team_season_advanced_stats_offense_passing_downs,rate,double precision,NO
+team_season_advanced_stats_offense_passing_downs,parent_row_id,bigint,NO
+team_season_advanced_stats_offense_passing_plays,cfbd_id,bigint,NO
+team_season_advanced_stats_offense_passing_plays,explosiveness,double precision,YES
+team_season_advanced_stats_offense_passing_plays,success_rate,double precision,NO
+team_season_advanced_stats_offense_passing_plays,total_ppa,double precision,NO
+team_season_advanced_stats_offense_passing_plays,ppa,double precision,NO
+team_season_advanced_stats_offense_passing_plays,rate,double precision,NO
+team_season_advanced_stats_offense_passing_plays,parent_row_id,bigint,NO
+team_season_advanced_stats_offense_rushing_plays,cfbd_id,bigint,NO
+team_season_advanced_stats_offense_rushing_plays,explosiveness,double precision,YES
+team_season_advanced_stats_offense_rushing_plays,success_rate,double precision,NO
+team_season_advanced_stats_offense_rushing_plays,total_ppa,double precision,NO
+team_season_advanced_stats_offense_rushing_plays,ppa,double precision,NO
+team_season_advanced_stats_offense_rushing_plays,rate,double precision,NO
+team_season_advanced_stats_offense_rushing_plays,parent_row_id,bigint,NO
+team_season_advanced_stats_offense_standard_downs,cfbd_id,bigint,NO
+team_season_advanced_stats_offense_standard_downs,explosiveness,double precision,YES
+team_season_advanced_stats_offense_standard_downs,success_rate,double precision,NO
+team_season_advanced_stats_offense_standard_downs,ppa,double precision,NO
+team_season_advanced_stats_offense_standard_downs,rate,double precision,NO
+team_season_advanced_stats_offense_standard_downs,parent_row_id,bigint,NO
+team_season_overview,cfbd_id,bigint,NO
+team_season_overview,advanced_ref_id,bigint,NO
+team_season_overview,passing_ref_id,bigint,YES
+team_season_overview,rushing_ref_id,bigint,YES
+team_season_overview,stat_rankings_ref_id,bigint,YES
+team_season_overview,season,integer,NO
+team_season_overview,team_id,integer,NO
+team_season_overview,team,text,NO
+team_season_overview_error,cfbd_id,bigint,NO
+team_season_overview_error,message,text,NO
+team_season_overview_players,cfbd_id,bigint,NO
+team_season_overview_players,parent_row_id,bigint,NO
+team_season_overview_ratings,cfbd_id,bigint,NO
+team_season_overview_ratings,srs_ref_id,bigint,YES
+team_season_overview_ratings,elo,double precision,YES
+team_season_overview_ratings,parent_row_id,bigint,NO
+team_season_overview_ratings_core,cfbd_id,bigint,NO
+team_season_overview_ratings_core,defense_ref_id,bigint,NO
+team_season_overview_ratings_core,offense_ref_id,bigint,NO
+team_season_overview_ratings_core,overall_ref_id,bigint,NO
+team_season_overview_ratings_core,parent_row_id,bigint,NO
+team_season_overview_ratings_fpi,cfbd_id,bigint,NO
+team_season_overview_ratings_fpi,special_teams_ref_id,bigint,NO
+team_season_overview_ratings_fpi,defense_ref_id,bigint,NO
+team_season_overview_ratings_fpi,offense_ref_id,bigint,NO
+team_season_overview_ratings_fpi,overall_ref_id,bigint,NO
+team_season_overview_ratings_fpi,parent_row_id,bigint,NO
+team_season_overview_ratings_sp,cfbd_id,bigint,NO
+team_season_overview_ratings_sp,special_teams_ref_id,bigint,NO
+team_season_overview_ratings_sp,defense_ref_id,bigint,NO
+team_season_overview_ratings_sp,offense_ref_id,bigint,NO
+team_season_overview_ratings_sp,overall_ref_id,bigint,NO
+team_season_overview_ratings_sp,parent_row_id,bigint,NO
+team_season_overview_record,cfbd_id,bigint,NO
+team_season_overview_record,ties,integer,NO
+team_season_overview_record,losses,integer,NO
+team_season_overview_record,wins,integer,NO
+team_season_overview_record,games,integer,NO
+team_season_overview_record,parent_row_id,bigint,NO
+team_season_player_ppa,cfbd_id,bigint,NO
+team_season_player_ppa,season,integer,NO
+team_season_player_ppa,id,text,NO
+team_season_player_ppa,name,text,YES
+team_season_player_ppa,position,text,YES
+team_season_player_ppa,team,text,NO
+team_season_player_ppa,conference,text,NO
+team_season_player_ppa,average_ppa_ref_id,bigint,NO
+team_season_player_ppa,total_ppa_ref_id,bigint,NO
+team_season_player_ppa_values,cfbd_id,bigint,NO
+team_season_player_ppa_values,all,double precision,YES
+team_season_player_ppa_values,pass,double precision,YES
+team_season_player_ppa_values,rush,double precision,YES
+team_season_player_ppa_values,first_down,double precision,YES
+team_season_player_ppa_values,second_down,double precision,YES
+team_season_player_ppa_values,third_down,double precision,YES
+team_season_player_ppa_values,standard_downs,double precision,YES
+team_season_player_ppa_values,passing_downs,double precision,YES
+team_season_player_usage,cfbd_id,bigint,NO
+team_season_player_usage,season,integer,NO
+team_season_player_usage,id,text,NO
+team_season_player_usage,name,text,YES
+team_season_player_usage,position,text,YES
+team_season_player_usage,team,text,NO
+team_season_player_usage,conference,text,NO
+team_season_player_usage_usage,cfbd_id,bigint,NO
+team_season_player_usage_usage,passing_downs,double precision,YES
+team_season_player_usage_usage,standard_downs,double precision,YES
+team_season_player_usage_usage,third_down,double precision,YES
+team_season_player_usage_usage,second_down,double precision,YES
+team_season_player_usage_usage,first_down,double precision,YES
+team_season_player_usage_usage,rush,double precision,YES
+team_season_player_usage_usage,pass,double precision,YES
+team_season_player_usage_usage,overall,double precision,YES
+team_season_player_usage_usage,parent_row_id,bigint,NO
+team_season_predicted_points_added,cfbd_id,bigint,NO
+team_season_predicted_points_added,season,integer,NO
+team_season_predicted_points_added,conference,text,NO
+team_season_predicted_points_added,team,text,NO
+team_season_predicted_points_added_defense,cfbd_id,bigint,NO
+team_season_predicted_points_added_defense,third_down,double precision,NO
+team_season_predicted_points_added_defense,second_down,double precision,NO
+team_season_predicted_points_added_defense,first_down,double precision,NO
+team_season_predicted_points_added_defense,rushing,double precision,NO
+team_season_predicted_points_added_defense,passing,double precision,NO
+team_season_predicted_points_added_defense,overall,double precision,NO
+team_season_predicted_points_added_defense,parent_row_id,bigint,NO
+team_season_predicted_points_added_defense_cumulative,cfbd_id,bigint,NO
+team_season_predicted_points_added_defense_cumulative,rushing,double precision,NO
+team_season_predicted_points_added_defense_cumulative,passing,double precision,NO
+team_season_predicted_points_added_defense_cumulative,total,double precision,NO
+team_season_predicted_points_added_defense_cumulative,parent_row_id,bigint,NO
+team_season_predicted_points_added_offense,cfbd_id,bigint,NO
+team_season_predicted_points_added_offense,third_down,double precision,NO
+team_season_predicted_points_added_offense,second_down,double precision,NO
+team_season_predicted_points_added_offense,first_down,double precision,NO
+team_season_predicted_points_added_offense,rushing,double precision,NO
+team_season_predicted_points_added_offense,passing,double precision,NO
+team_season_predicted_points_added_offense,overall,double precision,NO
+team_season_predicted_points_added_offense,parent_row_id,bigint,NO
+team_season_predicted_points_added_offense_cumulative,cfbd_id,bigint,NO
+team_season_predicted_points_added_offense_cumulative,rushing,double precision,NO
+team_season_predicted_points_added_offense_cumulative,passing,double precision,NO
+team_season_predicted_points_added_offense_cumulative,total,double precision,NO
+team_season_predicted_points_added_offense_cumulative,parent_row_id,bigint,NO
+team_season_ranked_rating,cfbd_id,bigint,NO
+team_season_ranked_rating,rating,double precision,YES
+team_season_ranked_rating,rank,integer,YES
+team_season_stat_rankings,cfbd_id,bigint,NO
+team_season_stat_rankings,team_id,double precision,NO
+team_season_stat_rankings,season,double precision,NO
+team_season_stat_rankings,division,text,NO
+team_season_stat_rankings,division_team_count,double precision,NO
+team_season_stat_rankings,calculated_at,text,NO
+team_season_stat_rankings,expires_at,text,NO
+team_season_stat_rankings,source_updated_at,text,NO
+team_season_stat_rankings,offense_ref_id,bigint,NO
+team_season_stat_rankings,defense_ref_id,bigint,NO
+team_sp,cfbd_id,bigint,NO
+team_sp,year,integer,NO
+team_sp,team,text,NO
+team_sp,conference,text,YES
+team_sp,rating,double precision,NO
+team_sp,ranking,integer,YES
+team_sp,second_order_wins,double precision,YES
+team_sp,sos,double precision,YES
+team_sp_defense,cfbd_id,bigint,NO
+team_sp_defense,passing_downs,double precision,YES
+team_sp_defense,standard_downs,double precision,YES
+team_sp_defense,passing,double precision,YES
+team_sp_defense,rushing,double precision,YES
+team_sp_defense,explosiveness,double precision,YES
+team_sp_defense,success,double precision,YES
+team_sp_defense,rating,double precision,NO
+team_sp_defense,ranking,integer,YES
+team_sp_defense,parent_row_id,bigint,NO
+team_sp_defense_havoc,cfbd_id,bigint,NO
+team_sp_defense_havoc,db,double precision,YES
+team_sp_defense_havoc,front_seven,double precision,YES
+team_sp_defense_havoc,total,double precision,YES
+team_sp_defense_havoc,parent_row_id,bigint,NO
+team_sp_offense,cfbd_id,bigint,NO
+team_sp_offense,pace,double precision,YES
+team_sp_offense,run_rate,double precision,YES
+team_sp_offense,passing_downs,double precision,YES
+team_sp_offense,standard_downs,double precision,YES
+team_sp_offense,passing,double precision,YES
+team_sp_offense,rushing,double precision,YES
+team_sp_offense,explosiveness,double precision,YES
+team_sp_offense,success,double precision,YES
+team_sp_offense,rating,double precision,NO
+team_sp_offense,ranking,integer,YES
+team_sp_offense,parent_row_id,bigint,NO
+team_sp_special_teams,cfbd_id,bigint,NO
+team_sp_special_teams,rating,double precision,YES
+team_sp_special_teams,parent_row_id,bigint,NO
+team_srs,cfbd_id,bigint,NO
+team_srs,year,integer,NO
+team_srs,team,text,NO
+team_srs,conference,text,YES
+team_srs,division,text,YES
+team_srs,rating,double precision,NO
+team_srs,ranking,integer,YES
+team_stat,cfbd_id,bigint,NO
+team_stat,season,integer,NO
+team_stat,team,text,NO
+team_stat,conference,text,NO
+team_stat,stat_name,text,NO
+team_stat,stat_value,jsonb,NO
+team_stat_rank,cfbd_id,bigint,NO
+team_stat_rank,rank,double precision,NO
+team_stat_rank,population,double precision,NO
+team_stat_rank,tied,boolean,NO
+team_stat_rank,percentile,double precision,NO
+team_success_rates,cfbd_id,bigint,NO
+team_success_rates,team,text,NO
+team_success_rates,overall_ref_id,bigint,NO
+team_success_rates,standard_downs_ref_id,bigint,NO
+team_success_rates,passing_downs_ref_id,bigint,NO
+team_talent,cfbd_id,bigint,NO
+team_talent,year,integer,NO
+team_talent,team,text,NO
+team_talent,talent,double precision,NO
+user_feature_access,cfbd_id,bigint,NO
+user_feature_access,adjusted_metrics,boolean,NO
+user_feature_access,weather,boolean,NO
+user_feature_access,scoreboard,boolean,NO
+user_feature_access,live_play_by_play,boolean,NO
+user_feature_access,graph_ql,boolean,NO
+user_info,cfbd_id,bigint,NO
+user_info,patron_level,double precision,NO
+user_info,tier_name,text,NO
+user_info,monthly_limit,double precision,YES
+user_info,remaining_calls,double precision,YES
+user_info,used_calls,double precision,YES
+user_info,reset_at,text,NO
+user_info,shared_pool,boolean,NO
+user_info,features_ref_id,bigint,NO
+user_info_products,cfbd_id,bigint,NO
+user_info_products,position,integer,NO
+user_info_products,value,text,NO
+user_info_products,parent_row_id,bigint,NO
+user_info_products,collection_position,integer,NO
+user_usage,cfbd_id,bigint,NO
+user_usage,window_ref_id,bigint,NO
+user_usage,api,text,NO
+user_usage,totals_ref_id,bigint,NO
+user_usage_endpoint,cfbd_id,bigint,NO
+user_usage_endpoint,api,text,NO
+user_usage_endpoint,endpoint,text,NO
+user_usage_endpoint,requests,double precision,NO
+user_usage_endpoint,last_used_at,text,NO
+user_usage_recent_request,cfbd_id,bigint,NO
+user_usage_recent_request,api,text,NO
+user_usage_recent_request,endpoint,text,NO
+user_usage_recent_request,requested_at,text,NO
+user_usage_totals,cfbd_id,bigint,NO
+user_usage_totals,requests,double precision,NO
+user_usage_totals,cfb_requests,double precision,NO
+user_usage_totals,cbb_requests,double precision,NO
+user_usage_totals,unique_endpoints,double precision,NO
+user_usage_window,cfbd_id,bigint,NO
+user_usage_window,start,text,NO
+user_usage_window,end,text,NO
+venue,cfbd_id,bigint,NO
+venue,id,integer,YES
+venue,name,text,YES
+venue,city,text,YES
+venue,state,text,YES
+venue,zip,text,YES
+venue,country_code,text,YES
+venue,timezone,text,YES
+venue,latitude,double precision,YES
+venue,longitude,double precision,YES
+venue,elevation,text,YES
+venue,capacity,integer,YES
+venue,construction_year,integer,YES
+venue,grass,boolean,YES
+venue,dome,boolean,YES
+wikidata_entity,wikidata_id,text,NO
